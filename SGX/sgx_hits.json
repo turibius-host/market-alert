@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OVHAAVS5L9RWB2XX/3f09e72adc8424254e3e928d49f119c90d352dc1eba5dc1c2f37e5f4dbcdcc01",
+    "company": "FUJI OFFSET PLATES MANUFACTURING LTD",
+    "security": "FUJI OFFSET PLATES MFG LTD",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Full Yearly Results",
+    "timestamp": "29 Nov 2026 12:19 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OVHAAVS5L9RWB2XX/3f09e72adc8424254e3e928d49f119c90d352dc1eba5dc1c2f37e5f4dbcdcc01",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/CW9X3VKYQWH5KDA7/24400aecda034aaef0fa9434ef63d0addbd0002c09ab3919306838b0d2a3dfc6",
     "company": "CASA HOLDINGS LIMITED",
     "security": "CASA HOLDINGS LIMITED",
@@ -6218,18 +6231,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/O5JMTAFEM9UDNQTC/e799a46ddf4b03ca534f3216e10eee02a62f604175f6800b5e5309d4a6313f44",
     "rules": [
       "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/D6L3QOGBAAK1AMUQ/54a9f6cd07051c3728af1cc8a79253e955196e63308573c98726e87705868f67",
-    "company": "WINKING STUDIOS LIMITED",
-    "security": "WINKING STUDIOS LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::Update on Issuance of Incentive Shares in relation to the Acquisition of SHANGHAI MINELOADER",
-    "timestamp": "23 Oct 2026 11:34 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/D6L3QOGBAAK1AMUQ/54a9f6cd07051c3728af1cc8a79253e955196e63308573c98726e87705868f67",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
