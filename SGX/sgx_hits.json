@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8KSZKXNOXQZC16V8/4f3ec6e05ad235d7b1c42e0faf9695b8b90508e601e20fba54f414f596f1e87c",
+    "company": "ESENTIA ENERGY DEVELOPMENT, S.A.B. DE C.V.",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Third Quarter Results",
+    "timestamp": "01 Dec 2026 02:35 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8KSZKXNOXQZC16V8/4f3ec6e05ad235d7b1c42e0faf9695b8b90508e601e20fba54f414f596f1e87c",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9OVKDX4O4RH1BX7O/80f643caa3d2ac7e07517a6680eda2df401cabe424ed630af955f2e949592d61",
+    "company": "ANNICA HOLDINGS LIMITED",
+    "security": "ANNICA HOLDINGS LTD",
+    "category": "General Announcement",
+    "title": "General Announcement:: Entry into MoU to Explore Opportunities in Sustainable Fuel Production & Rubber Waste Valorisation",
+    "timestamp": "30 Nov 2026 10:22 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9OVKDX4O4RH1BX7O/80f643caa3d2ac7e07517a6680eda2df401cabe424ed630af955f2e949592d61",
+    "rules": [
+      "MOU / Strategic Investment / Partnership"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/BU96B2UHB1VYCSL7/40b791749f1ebfda48929306d989f686dc2fa821f3beec7068ef65b1d657ac86",
     "company": "TOKYU CORPORATION",
     "security": "MULTIPLE",
@@ -6211,30 +6237,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/4SVLDNO6UN3KOG9L/d3709b696a6be18d6f2116503ea766a38405c2423c09f700a9adcaf246afa6bc",
     "rules": [
       "Bonus Issue / Capitalisation Issue"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/PVSC02VHQ0RYV0P9/a475d72c0358effd4f197fa443c6a0c33e4057c0ed383d269b04ba3b6bf84ce2",
-    "company": "GOLDEN AGRI-RESOURCES LTD",
-    "security": "GOLDEN AGRI-RESOURCES LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Notification of Results Release",
-    "timestamp": "26 Oct 2026 05:59 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PVSC02VHQ0RYV0P9/a475d72c0358effd4f197fa443c6a0c33e4057c0ed383d269b04ba3b6bf84ce2",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/FF81I9T4770EASIM/ce6855f0baacbc4248b5d3b655f6329d03dba3f2de57ee1d93ed35c9bb115ea9",
-    "company": "HG METAL MANUFACTURING LIMITED",
-    "security": "HG METAL MANUFACTURING LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::USE OF PROCEEDS FROM SHARE PLACEMENTS AND RIGHTS ISSUE",
-    "timestamp": "26 Oct 2026 05:31 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/FF81I9T4770EASIM/ce6855f0baacbc4248b5d3b655f6329d03dba3f2de57ee1d93ed35c9bb115ea9",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
     ]
   }
 ]
