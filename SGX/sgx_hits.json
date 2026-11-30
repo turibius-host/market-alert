@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BU96B2UHB1VYCSL7/40b791749f1ebfda48929306d989f686dc2fa821f3beec7068ef65b1d657ac86",
+    "company": "TOKYU CORPORATION",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "30 Nov 2026 02:52 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BU96B2UHB1VYCSL7/40b791749f1ebfda48929306d989f686dc2fa821f3beec7068ef65b1d657ac86",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/AANEROJCPOP20DHW/e2c497bdf2209261291c1a4cb6d73f7a9712dfb502dad3a5647c28b2c73547c9",
+    "company": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "security": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::Request for Trading Halt",
+    "timestamp": "30 Nov 2026 12:57 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/AANEROJCPOP20DHW/e2c497bdf2209261291c1a4cb6d73f7a9712dfb502dad3a5647c28b2c73547c9",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0W0KIDDPWU7C8YX4/2875209f67f04667828bbaa2d1cbea764627ab6b1571a62e06bb0901413d9840",
+    "company": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "security": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "category": "General Announcement",
+    "title": "General Announcement::Trading Halt",
+    "timestamp": "30 Nov 2026 12:57 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0W0KIDDPWU7C8YX4/2875209f67f04667828bbaa2d1cbea764627ab6b1571a62e06bb0901413d9840",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5CBAIN8MVD7FR8XN/94b4dd3373993f333d92319eeda8e2f5bc8361b1d80a14f17f35a34dc4221fe7",
+    "company": "AEM HOLDINGS LTD.",
+    "security": "AEM HOLDINGS LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::Complaint Against AEM Holdings Ltd. and Its Subsidiaries by Cohu, Inc. and Delta Design, Inc.",
+    "timestamp": "30 Nov 2026 08:00 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5CBAIN8MVD7FR8XN/94b4dd3373993f333d92319eeda8e2f5bc8361b1d80a14f17f35a34dc4221fe7",
+    "rules": [
+      "Watchlist: AEM"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/OVHAAVS5L9RWB2XX/3f09e72adc8424254e3e928d49f119c90d352dc1eba5dc1c2f37e5f4dbcdcc01",
     "company": "FUJI OFFSET PLATES MANUFACTURING LTD",
     "security": "FUJI OFFSET PLATES MFG LTD",
@@ -6181,54 +6233,6 @@
     "title": "General Announcement::USE OF PROCEEDS FROM SHARE PLACEMENTS AND RIGHTS ISSUE",
     "timestamp": "26 Oct 2026 05:31 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/FF81I9T4770EASIM/ce6855f0baacbc4248b5d3b655f6329d03dba3f2de57ee1d93ed35c9bb115ea9",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZF5L1H5PC8FOE947/9397f57ead7aea4ad2873c18804bcf2a18dc9b7c75c3d29b32a347a730542638",
-    "company": "HG METAL MANUFACTURING LIMITED",
-    "security": "HG METAL MANUFACTURING LTD",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::COMPLETION OF ACQUISITION OF PROPERTY LOCATED AT 47 TUAS VIEW CIRCUIT, SINGAPORE 637357",
-    "timestamp": "26 Oct 2026 05:30 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZF5L1H5PC8FOE947/9397f57ead7aea4ad2873c18804bcf2a18dc9b7c75c3d29b32a347a730542638",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YCJO66U83KS1ARTV/9bf6ab2a88f719ffdc414eb15c0060f23ffec11452eb9f35696687e2c1677714",
-    "company": "MICRO-MECHANICS (HOLDINGS) LTD.",
-    "security": "MICRO-MECHANICS (HOLDINGS) LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::First Quarter Results",
-    "timestamp": "26 Oct 2026 12:09 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YCJO66U83KS1ARTV/9bf6ab2a88f719ffdc414eb15c0060f23ffec11452eb9f35696687e2c1677714",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/LGLS4M12UUWQ6L24/f0deff55ca7de43815f1a19769461016ff0a86af76f8767b13d5e6922587b11f",
-    "company": "AJJ MEDTECH HOLDINGS LIMITED",
-    "security": "AJJ MEDTECH HOLDINGS LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update: First Commercial Order for AJJ-Branded Hemodialyzers",
-    "timestamp": "26 Oct 2026 08:08 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LGLS4M12UUWQ6L24/f0deff55ca7de43815f1a19769461016ff0a86af76f8767b13d5e6922587b11f",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/O5JMTAFEM9UDNQTC/e799a46ddf4b03ca534f3216e10eee02a62f604175f6800b5e5309d4a6313f44",
-    "company": "F J BENJAMIN HOLDINGS LTD",
-    "security": "F J BENJAMIN HOLDINGS LTD",
-    "category": "Placements",
-    "title": "Placements::PROPOSED PLACEMENT OF 115,000,000 NEW ORDINARY SHARES IN THE CAPITAL OF THE COMPANY",
-    "timestamp": "26 Oct 2026 07:35 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/O5JMTAFEM9UDNQTC/e799a46ddf4b03ca534f3216e10eee02a62f604175f6800b5e5309d4a6313f44",
     "rules": [
       "Rights Issue / Placement / Fundraising"
     ]
