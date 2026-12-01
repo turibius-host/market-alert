@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/Y07LWIAQQSUZLEHD/97cd93551d3d1cdca871513e654d236c007adfb0a8b4590e485a8fd43aa805d8",
+    "company": "UMS INTEGRATION LIMITED",
+    "security": "UMS INTEGRATION LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::UMS Acquires Property in Ho Chi Minh City, Vietnam",
+    "timestamp": "01 Dec 2026 06:30 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Y07LWIAQQSUZLEHD/97cd93551d3d1cdca871513e654d236c007adfb0a8b4590e485a8fd43aa805d8",
+    "rules": [
+      "Watchlist: UMS"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/8KSZKXNOXQZC16V8/4f3ec6e05ad235d7b1c42e0faf9695b8b90508e601e20fba54f414f596f1e87c",
     "company": "ESENTIA ENERGY DEVELOPMENT, S.A.B. DE C.V.",
     "security": "MULTIPLE",
@@ -6225,18 +6238,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/07ACQPZ4IFXCU22A/602fbd686229ef060e3e88ccb777a342613f6f753e7ba2fc1fed47a8f59d9edb",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/4SVLDNO6UN3KOG9L/d3709b696a6be18d6f2116503ea766a38405c2423c09f700a9adcaf246afa6bc",
-    "company": "ZIXIN GROUP HOLDINGS LIMITED",
-    "security": "ZIXIN GROUP HOLDINGS LIMITED",
-    "category": "Bonus Issue/ Capitalisation Issue",
-    "title": "REPL::Bonus Issue/ Capitalisation Issue::Mandatory",
-    "timestamp": "26 Oct 2026 06:02 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/4SVLDNO6UN3KOG9L/d3709b696a6be18d6f2116503ea766a38405c2423c09f700a9adcaf246afa6bc",
-    "rules": [
-      "Bonus Issue / Capitalisation Issue"
     ]
   }
 ]
