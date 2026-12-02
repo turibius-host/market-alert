@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/Y6FL1K3ME1N3BLUG/2d739e9129255acbd12abd6f41f053d40565b12dde89566395ede4be4aa58a09",
+    "company": "NAGOYA RAILROAD CO., LTD",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning the Status of Acquisition of Treasury Stock",
+    "timestamp": "02 Dec 2026 02:05 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Y6FL1K3ME1N3BLUG/2d739e9129255acbd12abd6f41f053d40565b12dde89566395ede4be4aa58a09",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/W3TJKAPOCEF4Z8YW/4124643ac0df0e3aee799db0d0af0ad785b14963dd3c97137322e3c4cf18d8a4",
+    "company": "THE PLACE HOLDINGS LIMITED",
+    "security": "THE PLACE HOLDINGS LIMITED",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::Request for Trading Halt",
+    "timestamp": "02 Dec 2026 07:51 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/W3TJKAPOCEF4Z8YW/4124643ac0df0e3aee799db0d0af0ad785b14963dd3c97137322e3c4cf18d8a4",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5D71UCHLTNM88BVP/2c77c2d9c826a94d79a8e674aea4e8ff7a2ecb7ab8c7abd56bf085f3c0991bea",
+    "company": "MOBILIARE LATAM, S.A. AND MOBILIARE LATAM MEXICO, S.A. DE C.V.",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Third Quarter Results",
+    "timestamp": "02 Dec 2026 06:58 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5D71UCHLTNM88BVP/2c77c2d9c826a94d79a8e674aea4e8ff7a2ecb7ab8c7abd56bf085f3c0991bea",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/Y07LWIAQQSUZLEHD/97cd93551d3d1cdca871513e654d236c007adfb0a8b4590e485a8fd43aa805d8",
     "company": "UMS INTEGRATION LIMITED",
     "security": "UMS INTEGRATION LIMITED",
@@ -6202,42 +6241,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/TOQTH4WGZS434J8C/5709fd1505a62474567e8af3d079bdbf5a6c8e1785d93e2c2b43757a2dde24ba",
     "rules": [
       "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/B16KRGVYM5K8G6HQ/570b6f2c99c45a0206e0b1ed947a115c9fd74cd6ad3e7fa5f12c380d79b12137",
-    "company": "IFAST CORPORATION LTD.",
-    "security": "IFAST CORPORATION LTD.",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "26 Oct 2026 07:09 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/B16KRGVYM5K8G6HQ/570b6f2c99c45a0206e0b1ed947a115c9fd74cd6ad3e7fa5f12c380d79b12137",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/EK98KB3H9BWTP9L2/774014406c66ac9fa3f9841ee23bb2456fe6c168d871bb821fcf7da138ded3c0",
-    "company": "STONEWEG EREIT MANAGEMENT PTE. LTD.",
-    "security": "STONEWEG EUROPE STAPLED TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::ANNOUNCEMENT DATE FOR RELEASE OF STONEWEG EUROPE STAPLED TRUST'S 3Q2026 BUSINESS UPDATE",
-    "timestamp": "26 Oct 2026 07:03 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/EK98KB3H9BWTP9L2/774014406c66ac9fa3f9841ee23bb2456fe6c168d871bb821fcf7da138ded3c0",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/07ACQPZ4IFXCU22A/602fbd686229ef060e3e88ccb777a342613f6f753e7ba2fc1fed47a8f59d9edb",
-    "company": "INFO-TECH SYSTEMS LTD.",
-    "security": "INFO-TECH SYSTEMS LTD.",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Updates for 3Q2026",
-    "timestamp": "26 Oct 2026 06:28 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/07ACQPZ4IFXCU22A/602fbd686229ef060e3e88ccb777a342613f6f753e7ba2fc1fed47a8f59d9edb",
-    "rules": [
-      "Trading / Business / Delivery Update"
     ]
   }
 ]
