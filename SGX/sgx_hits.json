@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6TL3PYKBDMQL8VMG/847230de4bb8385df5614ca163f7a3bd1581b332dac016df634b4da0aac5fac1",
+    "company": "CAPITALAND ASCOTT TRUST MANAGEMENT LIMITED",
+    "security": "CAPITALAND ASCOTT TRUST",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::The Proposed Divestment of Sydney Central Hotel",
+    "timestamp": "03 Dec 2026 06:41 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6TL3PYKBDMQL8VMG/847230de4bb8385df5614ca163f7a3bd1581b332dac016df634b4da0aac5fac1",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/B6VR3GBLXUSYYER0/4281ce81552d0f4dba0a8e4e03eaf2d765211fa3e5744cb15544526b47397336",
+    "company": "SINGAPORE TELECOMMUNICATIONS LIMITED",
+    "security": "SINGTEL",
+    "category": "Share Buy Back-On Market",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::S$2Bn Value Realisation Share Buy-back Programme",
+    "timestamp": "03 Dec 2026 06:29 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/B6VR3GBLXUSYYER0/4281ce81552d0f4dba0a8e4e03eaf2d765211fa3e5744cb15544526b47397336",
+    "rules": [
+      "Share Buyback"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OS1J7VYW7DNCEAMM/0281d61a9cdfcbe61bae22772a7c9d79ee1eb78be13fa162cbf6c0c00a69fdda",
+    "company": "HOTEL GRAND CENTRAL LIMITED",
+    "security": "HOTEL GRAND CENTRAL LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SYDNEY CENTRAL HOTEL",
+    "timestamp": "03 Dec 2026 06:18 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OS1J7VYW7DNCEAMM/0281d61a9cdfcbe61bae22772a7c9d79ee1eb78be13fa162cbf6c0c00a69fdda",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GYD4N15LLWQ3PVZL/5ecc851db824d3694390618425076977611f8eebf1a22f837ab2a9e2b26c3b00",
+    "company": "IWOW TECHNOLOGY LIMITED",
+    "security": "IWOW TECHNOLOGY LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::1HFY2027 Results Briefing Deck",
+    "timestamp": "03 Dec 2026 06:09 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GYD4N15LLWQ3PVZL/5ecc851db824d3694390618425076977611f8eebf1a22f837ab2a9e2b26c3b00",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/Y6FL1K3ME1N3BLUG/2d739e9129255acbd12abd6f41f053d40565b12dde89566395ede4be4aa58a09",
     "company": "NAGOYA RAILROAD CO., LTD",
     "security": "MULTIPLE",
@@ -6193,54 +6245,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/H0Z6FYA0ZVYCQU6U/19f2fe61279851a97cbf20699e5840e169855029d2b7d3f1d05f16a1e94cbd2d",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YKUJNDKRMT3DX9DR/0ec02e95a1479a68f2b2bbe3032c94e4d841b44b777f47e026d76869655e37f4",
-    "company": "META HEALTH LIMITED",
-    "security": "META HEALTH LIMITED",
-    "category": "Placements",
-    "title": "Placements::Proposed Placement of 640,000,000 New Ordinary Shares in the Capital of Meta Health Limited",
-    "timestamp": "26 Oct 2026 09:32 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YKUJNDKRMT3DX9DR/0ec02e95a1479a68f2b2bbe3032c94e4d841b44b777f47e026d76869655e37f4",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/UN832QSO0WIWJ5V1/dadd25c34e825a105fed9db9555b124d3a1ad393afd3b931a2d3d89a2426bd2a",
-    "company": "ZHONGXIN FRUIT AND JUICE LIMITED",
-    "security": "ZHONGXIN FRUIT AND JUICE LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::COMPULSORY ACQUISITION OF THE GROUP'S LAND AND BUILDINGS - SUPPLEMENTAL ANNOUNCEMENT",
-    "timestamp": "26 Oct 2026 09:26 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/UN832QSO0WIWJ5V1/dadd25c34e825a105fed9db9555b124d3a1ad393afd3b931a2d3d89a2426bd2a",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6YHVNB6E7NLS3A50/6eb4bb84543e6cc3b1542a5d8bfa0fd7a3a1db9bd794b361ae21df828daa64bb",
-    "company": "YAMADA GREEN RESOURCES LIMITED",
-    "security": "YAMADA GREEN RESOURCES LIMITED",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Update on Acquisition of Land and Building in Osaka City, Japan",
-    "timestamp": "26 Oct 2026 08:12 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6YHVNB6E7NLS3A50/6eb4bb84543e6cc3b1542a5d8bfa0fd7a3a1db9bd794b361ae21df828daa64bb",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/TOQTH4WGZS434J8C/5709fd1505a62474567e8af3d079bdbf5a6c8e1785d93e2c2b43757a2dde24ba",
-    "company": "IFAST CORPORATION LTD.",
-    "security": "IFAST CORPORATION LTD.",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::ANNOUCEMENT PURSUANT TO RULE 706A OF THE LISTING MANUAL",
-    "timestamp": "26 Oct 2026 07:10 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/TOQTH4WGZS434J8C/5709fd1505a62474567e8af3d079bdbf5a6c8e1785d93e2c2b43757a2dde24ba",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
