@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/XHQGF0JZBH1OA14Q/cfc949676c24d41f2df59ed0558b8205b395d771499219b17fc3b6490093dd8e",
+    "company": "JAPAN POST INSURANCE CO., LTD.",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning the Status of the Acquisition of Treasury Stock",
+    "timestamp": "04 Dec 2026 02:50 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/XHQGF0JZBH1OA14Q/cfc949676c24d41f2df59ed0558b8205b395d771499219b17fc3b6490093dd8e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/6TL3PYKBDMQL8VMG/847230de4bb8385df5614ca163f7a3bd1581b332dac016df634b4da0aac5fac1",
     "company": "CAPITALAND ASCOTT TRUST MANAGEMENT LIMITED",
     "security": "CAPITALAND ASCOTT TRUST",
@@ -6231,18 +6244,6 @@
     "title": "General Announcement::Keppel Infrastructure Trust Key Business and Operational Updates for the Third Quarter 2026",
     "timestamp": "27 Oct 2026 06:08 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/Z2KA199PUJK5DYNQ/0baa391b1816e69f3f55c9290b31fbe3c10891e94beee3ddbce73ae5f14aad8c",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/H0Z6FYA0ZVYCQU6U/19f2fe61279851a97cbf20699e5840e169855029d2b7d3f1d05f16a1e94cbd2d",
-    "company": "KORE US REIT MANAGEMENT PTE. LTD.",
-    "security": "KORE US REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::KORE US REIT Key Business and Operational Updates for the Third Quarter 2026",
-    "timestamp": "27 Oct 2026 06:02 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/H0Z6FYA0ZVYCQU6U/19f2fe61279851a97cbf20699e5840e169855029d2b7d3f1d05f16a1e94cbd2d",
     "rules": [
       "Trading / Business / Delivery Update"
     ]
