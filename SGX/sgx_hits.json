@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/TGOKIXH3DNKIMZI4/222627352cdf934a54d60142b009c83bae3971c5c6da5e1826ca63f1176dadf7",
+    "company": "KOH BROTHERS GROUP LIMITED",
+    "security": "",
+    "category": "Waiver",
+    "title": "Waiver::Waiver from Rule 1014(2) in relation to the Proposed Subscription in KBE's Rights Issue",
+    "timestamp": "04 Dec 2026 07:44 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/TGOKIXH3DNKIMZI4/222627352cdf934a54d60142b009c83bae3971c5c6da5e1826ca63f1176dadf7",
+    "rules": [
+      "Rights Issue / Placement / Fundraising"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/XHQGF0JZBH1OA14Q/cfc949676c24d41f2df59ed0558b8205b395d771499219b17fc3b6490093dd8e",
     "company": "JAPAN POST INSURANCE CO., LTD.",
     "security": "",
@@ -6232,18 +6245,6 @@
     "title": "General Announcement::Business Updates for the Third Quarter ended 30 September 2026",
     "timestamp": "27 Oct 2026 06:41 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/FH5D4UFZ9JZZFCXB/dc33a17a3718bf3288100770943d8a4057f9aa43623e12a31b0678afd40e8e8c",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/Z2KA199PUJK5DYNQ/0baa391b1816e69f3f55c9290b31fbe3c10891e94beee3ddbce73ae5f14aad8c",
-    "company": "KEPPEL INFRASTRUCTURE FUND MANAGEMENT PTE LTD",
-    "security": "KEPPEL INFRA TRUST WEF 2015",
-    "category": "General Announcement",
-    "title": "General Announcement::Keppel Infrastructure Trust Key Business and Operational Updates for the Third Quarter 2026",
-    "timestamp": "27 Oct 2026 06:08 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Z2KA199PUJK5DYNQ/0baa391b1816e69f3f55c9290b31fbe3c10891e94beee3ddbce73ae5f14aad8c",
     "rules": [
       "Trading / Business / Delivery Update"
     ]
