@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/RAC51U0AH2UNOZNL/511d3007cb2d1c97c08368cc6431b57550c637cda5fae3afecb8adc99d6917bc",
+    "company": "NCB FINANCIAL GROUP LIMITED",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Full Yearly Results",
+    "timestamp": "05 Dec 2026 11:50 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/RAC51U0AH2UNOZNL/511d3007cb2d1c97c08368cc6431b57550c637cda5fae3afecb8adc99d6917bc",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/TGOKIXH3DNKIMZI4/222627352cdf934a54d60142b009c83bae3971c5c6da5e1826ca63f1176dadf7",
     "company": "KOH BROTHERS GROUP LIMITED",
     "security": "",
@@ -6233,18 +6246,6 @@
     "title": "General Announcement::ESR-REIT 3Q2026 Interim Business Update",
     "timestamp": "27 Oct 2026 07:00 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/YFZEGXW2FZEMWKRO/295e9cb869ea14ff2397d98135f19465878a82097f36ef59901599ed3eb62762",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/FH5D4UFZ9JZZFCXB/dc33a17a3718bf3288100770943d8a4057f9aa43623e12a31b0678afd40e8e8c",
-    "company": "CAPITALAND ASCOTT TRUST MANAGEMENT LIMITED",
-    "security": "CAPITALAND ASCOTT TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Updates for the Third Quarter ended 30 September 2026",
-    "timestamp": "27 Oct 2026 06:41 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/FH5D4UFZ9JZZFCXB/dc33a17a3718bf3288100770943d8a4057f9aa43623e12a31b0678afd40e8e8c",
     "rules": [
       "Trading / Business / Delivery Update"
     ]
