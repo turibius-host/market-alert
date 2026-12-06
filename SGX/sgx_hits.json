@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/A1AHVOHZ3XJC6QDC/dff1c9a9329f3969345fa262d45948640116ea92e22b811690561c65afe14fd0",
+    "company": "ZHENENG JINJIANG ENVIRONMENT HOLDING COMPANY LIMITED",
+    "security": "ZHENENG JINJIANG ENV HLDG CO",
+    "category": "Other Scheme of Arrangement",
+    "title": "Other Scheme of Arrangement::SGX-ST Clearance for the Scheme Document and Court Hearing to convene court meeting",
+    "timestamp": "07 Dec 2026 07:11 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/A1AHVOHZ3XJC6QDC/dff1c9a9329f3969345fa262d45948640116ea92e22b811690561c65afe14fd0",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/JB5YMNWQ6JLNWZUM/cbfa12a51c9831bc3095cdf1ca898019ff628d0d128e0e0097b630562a30f4fd",
     "company": "ADVANCED SYSTEMS AUTOMATION LIMITED",
     "security": "ADVANCEDSYSTEMS AUTOMATION",
@@ -6235,18 +6248,6 @@
     "title": "General Announcement::Request for Lifting of Trading Halt - Sponsor's Statement",
     "timestamp": "27 Oct 2026 07:34 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/0IPFG9LRG6NDXTKI/e0bbe545bd868b0df406526b0f78fe02813d9e8414573e1894993e4157cedb6a",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/C2KOS7BBY4JE72P5/3819351c62e6ac89d16ee17a6d7bfd5329a8f021a222f9963714a2c76ea8c385",
-    "company": "ALLIANCE HEALTHCARE GROUP LIMITED",
-    "security": "ALLIANCE HEALTHCARE GROUP LTD",
-    "category": "Request for Lifting of Trading Halt",
-    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
-    "timestamp": "27 Oct 2026 07:31 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/C2KOS7BBY4JE72P5/3819351c62e6ac89d16ee17a6d7bfd5329a8f021a222f9963714a2c76ea8c385",
     "rules": [
       "Trading Halt / Suspension"
     ]
