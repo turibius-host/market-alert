@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0ADT6XLIB8XP7SH7/aa5947a3dc6b7162ebe6f86c01e801d1ed9e472baf7f0abf2708ef712feab4e1",
+    "company": "EINDEC CORPORATION LIMITED",
+    "security": "EINDEC CORPORATION LIMITED",
+    "category": "Placements",
+    "title": "Placements::Proposed Placement of 25,632,600 New Ordinary Shares - Receipt of Listing and Quotation Notice",
+    "timestamp": "07 Dec 2026 07:22 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0ADT6XLIB8XP7SH7/aa5947a3dc6b7162ebe6f86c01e801d1ed9e472baf7f0abf2708ef712feab4e1",
+    "rules": [
+      "Rights Issue / Placement / Fundraising"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/35U66Z9NL372BOQ2/f2fbe707073f64299ebfef3da39ceac221418277843b31088837c99e0815372e",
+    "company": "XMH HOLDINGS LTD.",
+    "security": "XMH HOLDINGS LTD",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Profit Guidance",
+    "timestamp": "07 Dec 2026 07:21 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/35U66Z9NL372BOQ2/f2fbe707073f64299ebfef3da39ceac221418277843b31088837c99e0815372e",
+    "rules": [
+      "Profit Guidance / Profit Warning"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/E49Q7AQ8WR8Y6X2N/4ae33db64e516c250cd5b2db6e334350f83abf13349a984ec24c4983d1f8e687",
+    "company": "WANDA PROPERTIES GLOBAL CO. LIMITED",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
+    "timestamp": "07 Dec 2026 07:09 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/E49Q7AQ8WR8Y6X2N/4ae33db64e516c250cd5b2db6e334350f83abf13349a984ec24c4983d1f8e687",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/Z2QJ3U3GT5B6171E/537cec7aa36ac06583349a48a53c69a2aebf05cf65b94dbdc4e7d524c4b1552f",
     "company": "Q & M DENTAL GROUP (SINGAPORE) LIMITED",
     "security": "Q & M DENTAL GROUP (S) LIMITED",
@@ -6215,42 +6254,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/IB065DN33RUIAZWW/bf4c0405262014b4be088c664674a52a9696a041723eb5c0b3f8beae2a9d8c45",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/AGA2X14HXB2Z50X2/aa46799faabbe9f48f37e48941c2650ed31cfaf187254c736b8d81587b8b573b",
-    "company": "AZTECH GLOBAL LTD.",
-    "security": "AZTECH GLOBAL LTD.",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "27 Oct 2026 05:13 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/AGA2X14HXB2Z50X2/aa46799faabbe9f48f37e48941c2650ed31cfaf187254c736b8d81587b8b573b",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZT4YVHBE880YC2GC/075cdf09aa393ecff31f58ea5899b38d99c6952c806fb09346792c5dd613182f",
-    "company": "MARUWA CO. LTD",
-    "security": "MARUWA CO. LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "27 Oct 2026 05:02 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZT4YVHBE880YC2GC/075cdf09aa393ecff31f58ea5899b38d99c6952c806fb09346792c5dd613182f",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6WB49FI65IH21PSY/70eee4992da8a7f2e861906b78734760520002224abb3d2ae7fa0a1247ec5e34",
-    "company": "ZHONGXIN FRUIT AND JUICE LIMITED",
-    "security": "ZHONGXIN FRUIT AND JUICE LTD",
-    "category": "Request for Trading Halt",
-    "title": "Request for Trading Halt::Request for Trading Halt",
-    "timestamp": "27 Oct 2026 01:08 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6WB49FI65IH21PSY/70eee4992da8a7f2e861906b78734760520002224abb3d2ae7fa0a1247ec5e34",
-    "rules": [
-      "Trading Halt / Suspension"
     ]
   }
 ]
