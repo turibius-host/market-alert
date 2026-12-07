@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/Z2QJ3U3GT5B6171E/537cec7aa36ac06583349a48a53c69a2aebf05cf65b94dbdc4e7d524c4b1552f",
+    "company": "Q & M DENTAL GROUP (SINGAPORE) LIMITED",
+    "security": "Q & M DENTAL GROUP (S) LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Q & M Dental Group - December 2026 Corporate and Business Update",
+    "timestamp": "07 Dec 2026 07:50 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Z2QJ3U3GT5B6171E/537cec7aa36ac06583349a48a53c69a2aebf05cf65b94dbdc4e7d524c4b1552f",
+    "rules": [
+      "Trading / Business / Delivery Update"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/A1AHVOHZ3XJC6QDC/dff1c9a9329f3969345fa262d45948640116ea92e22b811690561c65afe14fd0",
     "company": "ZHENENG JINJIANG ENVIRONMENT HOLDING COMPANY LIMITED",
     "security": "ZHENENG JINJIANG ENV HLDG CO",
@@ -6236,18 +6249,6 @@
     "title": "Request for Trading Halt::Request for Trading Halt",
     "timestamp": "27 Oct 2026 01:08 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/6WB49FI65IH21PSY/70eee4992da8a7f2e861906b78734760520002224abb3d2ae7fa0a1247ec5e34",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0IPFG9LRG6NDXTKI/e0bbe545bd868b0df406526b0f78fe02813d9e8414573e1894993e4157cedb6a",
-    "company": "ALLIANCE HEALTHCARE GROUP LIMITED",
-    "security": "ALLIANCE HEALTHCARE GROUP LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::Request for Lifting of Trading Halt - Sponsor's Statement",
-    "timestamp": "27 Oct 2026 07:34 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0IPFG9LRG6NDXTKI/e0bbe545bd868b0df406526b0f78fe02813d9e8414573e1894993e4157cedb6a",
     "rules": [
       "Trading Halt / Suspension"
     ]
