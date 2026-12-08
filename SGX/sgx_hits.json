@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/J3ETIH218K4V1VVC/df7b808d7b23fa5bb1821dbc55ff459c76d9e12bad18ab2f0c731a2c87dbe401",
+    "company": "AGILE GROUP HOLDINGS LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::TRADING HALT",
+    "timestamp": "08 Dec 2026 10:55 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/J3ETIH218K4V1VVC/df7b808d7b23fa5bb1821dbc55ff459c76d9e12bad18ab2f0c731a2c87dbe401",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/0ADT6XLIB8XP7SH7/aa5947a3dc6b7162ebe6f86c01e801d1ed9e472baf7f0abf2708ef712feab4e1",
     "company": "EINDEC CORPORATION LIMITED",
     "security": "EINDEC CORPORATION LIMITED",
@@ -6242,18 +6255,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/23XN408B5P4URB6P/4b789a42cc25d0d0f6a27acfbc05ca0b52643318a6e8cb3fc124d24661c6cf78",
     "rules": [
       "Takeover / Privatisation Offer"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/IB065DN33RUIAZWW/bf4c0405262014b4be088c664674a52a9696a041723eb5c0b3f8beae2a9d8c45",
-    "company": "DIGITAL CORE REIT MANAGEMENT PTE. LTD.",
-    "security": "DIGITAL CORE REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::Digital Core REIT Business and Operational Update for the Third Quarter ended 30 September 2026",
-    "timestamp": "27 Oct 2026 05:17 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IB065DN33RUIAZWW/bf4c0405262014b4be088c664674a52a9696a041723eb5c0b3f8beae2a9d8c45",
-    "rules": [
-      "Trading / Business / Delivery Update"
     ]
   }
 ]
