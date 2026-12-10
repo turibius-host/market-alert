@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZUWM6YMX0RDF8V5P/8b6eecbdc29b8103d51d2b4c0c4d13211ae788f7de8bf405ef46b8cea9eaae83",
+    "company": "DEL MONTE PACIFIC LIMITED",
+    "security": "DEL MONTE PACIFIC LIMITED",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "10 Dec 2026 05:26 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZUWM6YMX0RDF8V5P/8b6eecbdc29b8103d51d2b4c0c4d13211ae788f7de8bf405ef46b8cea9eaae83",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/NP00FQ7PLECM8UVC/79b46baf4ed86bb5d294dfc35df4cf82aeb87cb6c51028624356801199f2c7b3",
+    "company": "SEKISUI HOUSE, LTD.",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Third Quarter Results",
+    "timestamp": "10 Dec 2026 12:12 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/NP00FQ7PLECM8UVC/79b46baf4ed86bb5d294dfc35df4cf82aeb87cb6c51028624356801199f2c7b3",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZK7O31VW3XZQE05J/6549a3aabd73cf2f0a395b37e90e17294d94a5a931fef9b426c39d3eee9c0cd7",
     "company": "OLAM GROUP LIMITED",
     "security": "MULTIPLE",
@@ -6237,30 +6263,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/HN1NUN59H1TBJG5M/b09b4c4d95994af4b3fb6bc0437ba916f44bb39b073b46746f5cc6f4e420c073",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/HXY1J7CEJ9H5O0UF/e54fe6f6fbc9aed72e88e4f21c2574038bac1aaf44803c753309c2f4c1c7eea6",
-    "company": "NEXTERA ENERGY CAPITAL HOLDINGS, INC.",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "27 Oct 2026 09:27 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/HXY1J7CEJ9H5O0UF/e54fe6f6fbc9aed72e88e4f21c2574038bac1aaf44803c753309c2f4c1c7eea6",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/PDT46G7JJILO18I0/87d4e839e83dc34c898f8a424fb432b33f6bfc937f8765799d3d3775b1f5650a",
-    "company": "ZHONGXIN FRUIT AND JUICE LIMITED",
-    "security": "ZHONGXIN FRUIT AND JUICE LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::Request for lifting of Trading Halt - Sponsor's Statement",
-    "timestamp": "27 Oct 2026 08:37 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PDT46G7JJILO18I0/87d4e839e83dc34c898f8a424fb432b33f6bfc937f8765799d3d3775b1f5650a",
-    "rules": [
-      "Trading Halt / Suspension"
     ]
   }
 ]
