@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5EUBUUUVS3L68ZK3/72e167d2a5b361bf2c586281239dda9ba4b9945490eb9b3daa070e1de987efd0",
+    "company": "CIMIC FINANCE LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::CIMICs LEIGHTON ASIA AWARDED SUBSEA PIPELINES CONTRACT FOR OFFSHORE GAS DEVELOPMENT IN INDIA",
+    "timestamp": "11 Dec 2026 09:00 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5EUBUUUVS3L68ZK3/72e167d2a5b361bf2c586281239dda9ba4b9945490eb9b3daa070e1de987efd0",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZUWM6YMX0RDF8V5P/8b6eecbdc29b8103d51d2b4c0c4d13211ae788f7de8bf405ef46b8cea9eaae83",
     "company": "DEL MONTE PACIFIC LIMITED",
     "security": "DEL MONTE PACIFIC LIMITED",
@@ -6249,18 +6262,6 @@
     "title": "General Announcement::CLINT 3Q 2026 Business Updates",
     "timestamp": "28 Oct 2026 07:07 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/0SGVTEB4VPSJT6DE/65a07a75cd73b47edf526aab5abb29e4d1f10c0d186fee5038d1b97077d46830",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/HN1NUN59H1TBJG5M/b09b4c4d95994af4b3fb6bc0437ba916f44bb39b073b46746f5cc6f4e420c073",
-    "company": "KEPPEL REIT MANAGEMENT LIMITED",
-    "security": "KEPPEL REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::Keppel REIT Key Business and Operational Updates for the Third Quarter of 2026",
-    "timestamp": "28 Oct 2026 07:00 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/HN1NUN59H1TBJG5M/b09b4c4d95994af4b3fb6bc0437ba916f44bb39b073b46746f5cc6f4e420c073",
     "rules": [
       "Trading / Business / Delivery Update"
     ]
