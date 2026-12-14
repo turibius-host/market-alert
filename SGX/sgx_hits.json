@@ -1,5 +1,70 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/E0M5UPCJ2OQDNJ6B/e1a008b1c0e2d56d5507816f4a3495d1ce5d8f598c4a74d40bc6b22b0c04fcf5",
+    "company": "SEMBCORP INDUSTRIES LTD",
+    "security": "SEMBCORP INDUSTRIES LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SHARES IN B.GRIMM",
+    "timestamp": "14 Dec 2026 08:23 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/E0M5UPCJ2OQDNJ6B/e1a008b1c0e2d56d5507816f4a3495d1ce5d8f598c4a74d40bc6b22b0c04fcf5",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/R7CYUYSCBNC9KBJU/892c8f383b32f4e2862e6fa4b12f45c6a8aad16e3114ad80239ac6228eaaa2d7",
+    "company": "SEMBCORP INDUSTRIES LTD",
+    "security": "SEMBCORP INDUSTRIES LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "WD::Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SHARES IN B.GRIMM",
+    "timestamp": "14 Dec 2026 08:19 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/R7CYUYSCBNC9KBJU/892c8f383b32f4e2862e6fa4b12f45c6a8aad16e3114ad80239ac6228eaaa2d7",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/HRL3QUD05ZFOI1OH/aa9db9faafb5c7c0b3baecd544e7cb12e59767fd05dbd5f36297b4c7c4ced100",
+    "company": "SEMBCORP INDUSTRIES LTD",
+    "security": "SEMBCORP INDUSTRIES LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "REPL::Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SHARES IN B.GRIMM",
+    "timestamp": "14 Dec 2026 08:10 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/HRL3QUD05ZFOI1OH/aa9db9faafb5c7c0b3baecd544e7cb12e59767fd05dbd5f36297b4c7c4ced100",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZBDZPMLIEG2RJS4X/2812fc45c57d3093cd65c25a4c8838e46ba0a650f2ebbc727a64bc1b66cd461d",
+    "company": "SEMBCORP INDUSTRIES LTD",
+    "security": "SEMBCORP INDUSTRIES LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "REPL::Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SHARES IN B.GRIMM",
+    "timestamp": "14 Dec 2026 08:10 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZBDZPMLIEG2RJS4X/2812fc45c57d3093cd65c25a4c8838e46ba0a650f2ebbc727a64bc1b66cd461d",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GHMLKLV84FCLPIOE/8261422194c79c464a839925136663862a95914c98d294cb6b16f93c9d8d3e67",
+    "company": "SEMBCORP INDUSTRIES LTD",
+    "security": "SEMBCORP INDUSTRIES LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF SHARES IN B.GRIMM",
+    "timestamp": "14 Dec 2026 07:57 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GHMLKLV84FCLPIOE/8261422194c79c464a839925136663862a95914c98d294cb6b16f93c9d8d3e67",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/5EUBUUUVS3L68ZK3/72e167d2a5b361bf2c586281239dda9ba4b9945490eb9b3daa070e1de987efd0",
     "company": "CIMIC FINANCE LIMITED",
     "security": "MULTIPLE",
@@ -6204,66 +6269,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/XQDRAZ53UXFV9982/9abfaa6458734a30d2029cdab5d3b9ec94c9765f9469edd5c02c1c85683263e8",
     "rules": [
       "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/X2X8USVNZ1H960Z1/5a955a0c8f51706751aae6aaf432428793f1d4131b42a01d0da8b6c6cf792265",
-    "company": "ADVANTEST CORPORATION",
-    "security": "ADVANTEST CORP JPY100B Z310328",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "28 Oct 2026 02:56 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/X2X8USVNZ1H960Z1/5a955a0c8f51706751aae6aaf432428793f1d4131b42a01d0da8b6c6cf792265",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/UEI6RM56AZ2Z81EM/3d464684fc35b9962d6d953f2d30ace08b2e419cc8e81a2cbdb8ce8380e92120",
-    "company": "STANDARD CHARTERED BANK (SINGAPORE) LIMITED",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "28 Oct 2026 01:43 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/UEI6RM56AZ2Z81EM/3d464684fc35b9962d6d953f2d30ace08b2e419cc8e81a2cbdb8ce8380e92120",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9CNAU2Q5BFGGP0CC/95c40dad69e5c0894647b46468385b4c22a1dcc4aba87302b098b6bfe50a70bc",
-    "company": "TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "28 Oct 2026 07:13 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9CNAU2Q5BFGGP0CC/95c40dad69e5c0894647b46468385b4c22a1dcc4aba87302b098b6bfe50a70bc",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1ER17H7GDEAK4K5Q/40c3e40b4ef5277c58eecbd74c74420abcc6516a57d48a2853f9c46424616d69",
-    "company": "CAPITALAND INDIA TRUST MANAGEMENT PTE. LTD.",
-    "security": "CAPITALAND INDIA TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::Use of Proceeds from the Private Placement",
-    "timestamp": "28 Oct 2026 07:09 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1ER17H7GDEAK4K5Q/40c3e40b4ef5277c58eecbd74c74420abcc6516a57d48a2853f9c46424616d69",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0SGVTEB4VPSJT6DE/65a07a75cd73b47edf526aab5abb29e4d1f10c0d186fee5038d1b97077d46830",
-    "company": "CAPITALAND INDIA TRUST MANAGEMENT PTE. LTD.",
-    "security": "CAPITALAND INDIA TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::CLINT 3Q 2026 Business Updates",
-    "timestamp": "28 Oct 2026 07:07 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0SGVTEB4VPSJT6DE/65a07a75cd73b47edf526aab5abb29e4d1f10c0d186fee5038d1b97077d46830",
-    "rules": [
-      "Trading / Business / Delivery Update"
     ]
   }
 ]
