@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/M168UPYBS0AU1ALX/51f801bb55abb5a09cf721617f286ca8082d3788b57a52ee899078c268ddb1d8",
+    "company": "MANULIFE US REAL ESTATE MANAGEMENT PTE. LTD.",
+    "security": "MANULIFE US REIT",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::Request for Trading Halt",
+    "timestamp": "15 Dec 2026 07:32 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/M168UPYBS0AU1ALX/51f801bb55abb5a09cf721617f286ca8082d3788b57a52ee899078c268ddb1d8",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3J7QBJNF2YMLA39X/9dc40d27f1d9b5816f7f4d548377409c7fc24cf47d07e15dc32438fe2a966ccb",
+    "company": "PARKWAY TRUST MANAGEMENT LIMITED",
+    "security": "PARKWAYLIFE REIT",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Completion of the Acquisition of Three Nursing Homes in France",
+    "timestamp": "15 Dec 2026 07:31 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3J7QBJNF2YMLA39X/9dc40d27f1d9b5816f7f4d548377409c7fc24cf47d07e15dc32438fe2a966ccb",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/E0M5UPCJ2OQDNJ6B/e1a008b1c0e2d56d5507816f4a3495d1ce5d8f598c4a74d40bc6b22b0c04fcf5",
     "company": "SEMBCORP INDUSTRIES LTD",
     "security": "SEMBCORP INDUSTRIES LTD",
@@ -6245,30 +6271,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/0YP5QZHLS5K8JVSN/204a79bde96896ece8f432f2429a47a00d26edbef806705f7ecc187eca2f1199",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1V0GZ003Q7Q0O1YW/7e9a77510e369c38e0ad5cc1c2270239a2ff1a7546a7683f1d6245f538e72d84",
-    "company": "NOMURA HOLDINGS, INC",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "28 Oct 2026 03:53 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1V0GZ003Q7Q0O1YW/7e9a77510e369c38e0ad5cc1c2270239a2ff1a7546a7683f1d6245f538e72d84",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/XQDRAZ53UXFV9982/9abfaa6458734a30d2029cdab5d3b9ec94c9765f9469edd5c02c1c85683263e8",
-    "company": "ADVANTEST CORPORATION",
-    "security": "ADVANTEST CORP JPY100B Z310328",
-    "category": "General Announcement",
-    "title": "General Announcement::Completion of Disposal of Treasury Stocks based on the Post-issued Restricted Stock Unit Plan",
-    "timestamp": "28 Oct 2026 03:09 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/XQDRAZ53UXFV9982/9abfaa6458734a30d2029cdab5d3b9ec94c9765f9469edd5c02c1c85683263e8",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
