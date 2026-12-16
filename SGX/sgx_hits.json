@@ -1,5 +1,96 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/PLZ0ZDMY5H55K1YI/523774fb72ccc10b3e0415d92b3fd0e057a09479cd3fba1d37dad3c5e85bc6ff",
+    "company": "SUNPOWER GROUP LTD.",
+    "security": "MULTIPLE",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::Request for Trading Halt",
+    "timestamp": "16 Dec 2026 08:18 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PLZ0ZDMY5H55K1YI/523774fb72ccc10b3e0415d92b3fd0e057a09479cd3fba1d37dad3c5e85bc6ff",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/W09G88LSQV6G7V8V/33138cc15c427a3308b502ba56f1759f6db5895fa50a6286ab09dfe6ddbf7a66",
+    "company": "LHN LIMITED",
+    "security": "LHN LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Sale of 288RV & 298RV and Leaseback - Extension of Completion Date",
+    "timestamp": "16 Dec 2026 08:10 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/W09G88LSQV6G7V8V/33138cc15c427a3308b502ba56f1759f6db5895fa50a6286ab09dfe6ddbf7a66",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/82T7CD90VBXWNILH/4790f0f2eef2d985f31d5ad3280a22c978c73dc2381d7b9a1ac30240af007d3e",
+    "company": "COLIWOO HOLDINGS LIMITED",
+    "security": "COLIWOO HOLDINGS LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Sale and Leaseback of 288 and 298 River Valley Road - Extension of Completion Date",
+    "timestamp": "16 Dec 2026 07:45 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/82T7CD90VBXWNILH/4790f0f2eef2d985f31d5ad3280a22c978c73dc2381d7b9a1ac30240af007d3e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1NBWSAU0J8M8TIF5/ce829cf7ae7af1049cfeb67104584f4fae20e42b98fcff0d322bc279de7c4efd",
+    "company": "MANULIFE US REAL ESTATE MANAGEMENT PTE. LTD.",
+    "security": "MANULIFE US REIT",
+    "category": "Request for Lifting of Trading Halt",
+    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
+    "timestamp": "16 Dec 2026 07:22 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1NBWSAU0J8M8TIF5/ce829cf7ae7af1049cfeb67104584f4fae20e42b98fcff0d322bc279de7c4efd",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/F2DHC7K2NX5HYJCF/6d4f78042b06e84e9171f14635706b577615a14ef444431ce7eda5fecbeaf61d",
+    "company": "RENAISSANCE UNITED LIMITED",
+    "security": "RENAISSANCE UNITED LIMITED",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
+    "timestamp": "15 Dec 2026 09:44 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/F2DHC7K2NX5HYJCF/6d4f78042b06e84e9171f14635706b577615a14ef444431ce7eda5fecbeaf61d",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/JP2W3YYZQR2TQCLS/99706f7cf259a9d5de1e310def02b9f0ccb52a8ab9ce2403098208beadd65cd1",
+    "company": "ADDVALUE TECHNOLOGIES LTD",
+    "security": "ADDVALUE TECHNOLOGIES LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::ADDVALUE SECURES US$5.5M ORDERS, ADDING A NEW CUSTOMER IN SPACE CONNECTIVITY",
+    "timestamp": "15 Dec 2026 08:21 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/JP2W3YYZQR2TQCLS/99706f7cf259a9d5de1e310def02b9f0ccb52a8ab9ce2403098208beadd65cd1",
+    "rules": [
+      "Strategic / Business Development News"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZJFODYF08IR1O63S/8ef6556154499ca9ddeb173a09861aa1158ac4901de4ff7f101ed7ef49f6136d",
+    "company": "MERCURIUS CAP INVESTMENT LTD",
+    "security": "MERCURIUS CAP INVESTMENT LTD",
+    "category": "Announcement in Relation to Regulatory Actions by SGX and/ or Other Authorities",
+    "title": "Announcement in Relation to Regulatory Actions by SGX and/or Other Authorities::Receipt of delisting notice from Singapore Exchange Regulation",
+    "timestamp": "15 Dec 2026 08:06 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZJFODYF08IR1O63S/8ef6556154499ca9ddeb173a09861aa1158ac4901de4ff7f101ed7ef49f6136d",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/M168UPYBS0AU1ALX/51f801bb55abb5a09cf721617f286ca8082d3788b57a52ee899078c268ddb1d8",
     "company": "MANULIFE US REAL ESTATE MANAGEMENT PTE. LTD.",
     "security": "MANULIFE US REIT",
@@ -6185,90 +6276,6 @@
     "title": "Financial Statements and Related Announcement::Third Quarter Results",
     "timestamp": "28 Oct 2026 06:28 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/U98QXD5W8S52N8KB/1d39efdd813326b6f52b962460ea4c923f85267b46e6f8fc0651ad32e32c3f7b",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YK5X1WOQJUCAOXK5/eb9767ed537472a97931ca8a21a41dee7fc511584248dc64243cc8751713724f",
-    "company": "NANOFILM TECHNOLOGIES INTERNATIONAL LIMITED",
-    "security": "NANOFILM TECHNOLOGIES INTL LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for 3Q2026",
-    "timestamp": "28 Oct 2026 05:48 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YK5X1WOQJUCAOXK5/eb9767ed537472a97931ca8a21a41dee7fc511584248dc64243cc8751713724f",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GLAVJR9NM37EZSB8/954b8701c35ded11a45a654b657599fac7f0c520d3f109dbe77914b20c87b397",
-    "company": "A-SMART HOLDINGS LTD.",
-    "security": "A-SMART HOLDINGS LTD.",
-    "category": "General Announcement",
-    "title": "General Announcement::Proposed Renounceable Non-Underwritten Rights Issue - Receipt of Whitewash Waiver from SIC",
-    "timestamp": "28 Oct 2026 05:43 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GLAVJR9NM37EZSB8/954b8701c35ded11a45a654b657599fac7f0c520d3f109dbe77914b20c87b397",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/O7NC24QQGCBVQ487/19b1fc90d56c699d067c6742a03826efab056bfc5b12edaf2a4c6f601dd22bae",
-    "company": "WILMAR INTERNATIONAL LIMITED",
-    "security": "WILMAR INTERNATIONAL LIMITED",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "28 Oct 2026 05:40 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/O7NC24QQGCBVQ487/19b1fc90d56c699d067c6742a03826efab056bfc5b12edaf2a4c6f601dd22bae",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/DSJYSBBYKBG620V3/1315b956aaa845d92ed12d0e795eb6355cbbe81e3e667ad2ac6e83eef37d75f5",
-    "company": "DISA LIMITED",
-    "security": "MULTIPLE",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::ADDITIONAL INVESTMENT IN DIGITAL LIFE LINE PTE. LTD.",
-    "timestamp": "28 Oct 2026 05:38 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/DSJYSBBYKBG620V3/1315b956aaa845d92ed12d0e795eb6355cbbe81e3e667ad2ac6e83eef37d75f5",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0VFDW6DV17NF0BVI/60bf7f6f183d5f8945338fd3bfef907135cffb11c6bcdf4efc120bed9a328ff6",
-    "company": "LANDMARK REIT MANAGEMENT LTD.",
-    "security": "MULTIPLE",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for the Third Quarter Ended 30 September 2026",
-    "timestamp": "28 Oct 2026 05:38 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0VFDW6DV17NF0BVI/60bf7f6f183d5f8945338fd3bfef907135cffb11c6bcdf4efc120bed9a328ff6",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0IA3TPV81HW6NYDT/613430659e9385c1471b3fdbd2912c500c1e1b26b7264870759e248f45e1753e",
-    "company": "NOMURA HOLDINGS, INC",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "28 Oct 2026 03:55 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0IA3TPV81HW6NYDT/613430659e9385c1471b3fdbd2912c500c1e1b26b7264870759e248f45e1753e",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0YP5QZHLS5K8JVSN/204a79bde96896ece8f432f2429a47a00d26edbef806705f7ecc187eca2f1199",
-    "company": "NOMURA HOLDINGS, INC",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "28 Oct 2026 03:54 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0YP5QZHLS5K8JVSN/204a79bde96896ece8f432f2429a47a00d26edbef806705f7ecc187eca2f1199",
     "rules": [
       "Financial Results Release"
     ]
