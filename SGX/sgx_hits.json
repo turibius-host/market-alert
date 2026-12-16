@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/CDUCF8J380HWQUT8/531fadf340ee558a0e5180a5b8211154f91f2589fa2425f8f19edafc157763b2",
+    "company": "OUE HEALTHCARE LIMITED",
+    "security": "OUE HEALTHCARE LIMITED",
+    "category": "Delisting of Security",
+    "title": "Delisting of Security::Mandatory",
+    "timestamp": "16 Dec 2026 08:55 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/CDUCF8J380HWQUT8/531fadf340ee558a0e5180a5b8211154f91f2589fa2425f8f19edafc157763b2",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/LYXCBDH8UGB1JBLZ/192289d2413549bff2ec9b2d4356874a350c75ffe85c5e41dd67d18236d9de9a",
+    "company": "MEDINEX LIMITED",
+    "security": "MEDINEX LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::DISPOSAL OF 100% EQUITY INTEREST IN NEX HEALTHCARE PTE. LTD. TO HEALTHCARE ESSENTIALS PTE. LTD.",
+    "timestamp": "16 Dec 2026 08:19 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LYXCBDH8UGB1JBLZ/192289d2413549bff2ec9b2d4356874a350c75ffe85c5e41dd67d18236d9de9a",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/3VE374459H18QY2T/27a7f09ce0a8adfb56f2e03e0dc1e7e7d76bdc9bca7c891e2623d5ab8ee0c047",
     "company": "MAPLETREE INDUSTRIAL TRUST MANAGEMENT LTD.",
     "security": "MAPLETREE INDUSTRIAL TRUST",
@@ -6254,30 +6280,6 @@
     "title": "Financial Statements and Related Announcement::Half Yearly Results",
     "timestamp": "28 Oct 2026 10:57 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/SNKDSMB1RU3VG30S/2b5e478c406e6c43a9d7f3dec5b2a2a9ee87137b211205a1db45a6fd0889ee6e",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/WRVB5MLC5M1F4A9Z/35a1adaf8295edd7663841eaa714d5721c32a04bcd6d6868a6f1afaa770d6a31",
-    "company": "SAMUDERA SHIPPING LINE LTD",
-    "security": "SAMUDERA SHIPPING LINE LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::3rd QUARTER 2026 BUSINESS UPDATE",
-    "timestamp": "28 Oct 2026 09:03 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/WRVB5MLC5M1F4A9Z/35a1adaf8295edd7663841eaa714d5721c32a04bcd6d6868a6f1afaa770d6a31",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/4D3JPTAMMCCS3ATX/5b768c1792bd99a29064c8bb573c52905715f091b602a62aec3d9f8c214c8193",
-    "company": "JAPAN FOODS HOLDING LTD.",
-    "security": "JAPAN FOODS HOLDING LTD.",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "28 Oct 2026 07:18 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/4D3JPTAMMCCS3ATX/5b768c1792bd99a29064c8bb573c52905715f091b602a62aec3d9f8c214c8193",
     "rules": [
       "Financial Results Release"
     ]
