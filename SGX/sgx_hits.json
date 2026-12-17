@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/EBW194YV8V8NE5AD/8db83faa9e27fee12e6b8add47587758b93df75590574b66a5669dcf3c84ca4b",
+    "company": "META HEALTH LIMITED",
+    "security": "META HEALTH LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Proposed Placement of 640,000,000 New Ordinary Shares - Lapse of Listing and Quotation Notice",
+    "timestamp": "17 Dec 2026 10:32 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/EBW194YV8V8NE5AD/8db83faa9e27fee12e6b8add47587758b93df75590574b66a5669dcf3c84ca4b",
+    "rules": [
+      "Rights Issue / Placement / Fundraising"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5K3X9B451ML3P0LT/c8e4a19c1800454eac482eb3080331d6574a9f206796648da35d5d3dce0ec275",
+    "company": "SERIAL SYSTEM LTD",
+    "security": "SERIAL SYSTEM LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::SERIAL ACHIEVA LIMITED - ENTRY INTO NON-BINDING MEMORANDUM OF UNDERSTANDING",
+    "timestamp": "17 Dec 2026 09:42 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5K3X9B451ML3P0LT/c8e4a19c1800454eac482eb3080331d6574a9f206796648da35d5d3dce0ec275",
+    "rules": [
+      "MOU / Strategic Investment / Partnership"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1TB7N3VJIXOPU8AD/fb434a657fb55de390b2969d1977917e8a2963b65cca59db4bbf535d954d1641",
+    "company": "INNOTEK LIMITED",
+    "security": "INNOTEK LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Acquisition - Rejection of Application for Waiver from Compliance with Rule 1014(2)",
+    "timestamp": "17 Dec 2026 08:30 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1TB7N3VJIXOPU8AD/fb434a657fb55de390b2969d1977917e8a2963b65cca59db4bbf535d954d1641",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/I7Q56TF5NJP3WOZO/21e3385e8d0bd6e27fbf947fac46580b4caa7145fc2ce387bf300ad0769c8da6",
     "company": "EUROSPORTS GLOBAL LIMITED",
     "security": "EUROSPORTS GLOBAL LIMITED",
@@ -6251,42 +6290,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/GO446NAEEVBLDPS2/059aa2ba432ccbb6ff78d6d3219b9e08b7a285a52e25ce91e45081a296d70b35",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GEHKOONGEK6D29XE/bfb44fe6c188e80db57db59b4cfc17363e57c657164e41b4a63b3cff632cdeb5",
-    "company": "M&C REIT MANAGEMENT LIMITED",
-    "security": "CDL HOSPITALITY TRUSTS",
-    "category": "General Announcement",
-    "title": "General Announcement::Operational Update for the Third Quarter and Nine Months Period Ended 30 September 2026",
-    "timestamp": "29 Oct 2026 07:42 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GEHKOONGEK6D29XE/bfb44fe6c188e80db57db59b4cfc17363e57c657164e41b4a63b3cff632cdeb5",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/37QKO2ZLAK6XZZCB/92916fd777b520fdf943852c5075bf16ffcebcc3c89bc4a78dcb3d9dcb3d74d9",
-    "company": "SEATRIUM LIMITED",
-    "security": "SEATRIUM LTD",
-    "category": "General Announcement",
-    "title": "General Announcement::Seatrium Limited Business Update for the 3rd quarter ended 30 September 2026",
-    "timestamp": "29 Oct 2026 07:31 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/37QKO2ZLAK6XZZCB/92916fd777b520fdf943852c5075bf16ffcebcc3c89bc4a78dcb3d9dcb3d74d9",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/SU98E9BQCXU30M1I/6f692f54e4f87625b81b80c5719745137644d00f82d39b76796e3bb3548d1e65",
-    "company": "KEPPEL LTD.",
-    "security": "KEPPEL LTD.",
-    "category": "General Announcement",
-    "title": "General Announcement::Keppel's Business Update for 3Q & 9M 2026",
-    "timestamp": "29 Oct 2026 07:30 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/SU98E9BQCXU30M1I/6f692f54e4f87625b81b80c5719745137644d00f82d39b76796e3bb3548d1e65",
-    "rules": [
-      "Trading / Business / Delivery Update"
     ]
   }
 ]
