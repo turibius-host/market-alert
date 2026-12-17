@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/FDOLXKCEF3A22GNC/e85ccf88b9e5cb1c18e03c00f6ea5f853e7faf73c29e3d06efaf10fe308b9fff",
+    "company": "SUMITOMO MITSUI FINANCE AND LEASING COMPANY, LIMITED",
+    "security": "",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "17 Dec 2026 09:07 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/FDOLXKCEF3A22GNC/e85ccf88b9e5cb1c18e03c00f6ea5f853e7faf73c29e3d06efaf10fe308b9fff",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/RBZLUSV69XGVH16W/a1e1430b1951a45a0df5e3fb127bd5a7097ba65a7de25ae2e9896c040975b5a0",
+    "company": "Q & M DENTAL GROUP (SINGAPORE) LIMITED",
+    "security": "Q & M DENTAL GROUP (S) LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Investment in Shanghai Yangshan Medical Technology Co., Ltd. by a Subsidiary of the Group",
+    "timestamp": "17 Dec 2026 07:44 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/RBZLUSV69XGVH16W/a1e1430b1951a45a0df5e3fb127bd5a7097ba65a7de25ae2e9896c040975b5a0",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/WG7JGZBO8Z5S3X2P/1634e7a3bbcbd0759fad46b48dff34b8dbf019c6a49c695c56428954f29a3012",
+    "company": "RESONA BANK, LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::Announcement Regarding Status of Acquisition of Treasury Shares and Completion of Acquisition",
+    "timestamp": "17 Dec 2026 07:20 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/WG7JGZBO8Z5S3X2P/1634e7a3bbcbd0759fad46b48dff34b8dbf019c6a49c695c56428954f29a3012",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6B2EZHQ3A98ES04C/1442b6fc24ad810ca013e94798eb08f8950d96b4d15c1934399acd13b944a2fc",
+    "company": "AGILE GROUP HOLDINGS LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::(1) INSIDE INFORMATION REGARDING A-LIVING SMART CITY SERVICES CO., LTD.; & (2) RESUMPTION OF TRADING",
+    "timestamp": "17 Dec 2026 07:18 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6B2EZHQ3A98ES04C/1442b6fc24ad810ca013e94798eb08f8950d96b4d15c1934399acd13b944a2fc",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/CDUCF8J380HWQUT8/531fadf340ee558a0e5180a5b8211154f91f2589fa2425f8f19edafc157763b2",
     "company": "OUE HEALTHCARE LIMITED",
     "security": "OUE HEALTHCARE LIMITED",
@@ -6234,54 +6286,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/3PQVW1J3DJO49A76/671737d8ea5175793d739b1eea75586c834c719f03f4376f7d6ce44c81891868",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6FJNMAM0WORSPYS2/be74cac23b3598286a956be99655b43c88e11cedc03adc5b672898582b138993",
-    "company": "ULTRAGREEN.AI LIMITED",
-    "security": "MULTIPLE",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for 3Q FY2026",
-    "timestamp": "29 Oct 2026 06:54 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6FJNMAM0WORSPYS2/be74cac23b3598286a956be99655b43c88e11cedc03adc5b672898582b138993",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZOG3CLZ7498AS3YP/f2974afd89ffa84727f69c2cb09d568987114669a1113a6031dc4713d1c288ac",
-    "company": "FEO HOSPITALITY ASSET MANAGEMENT PTE. LTD.",
-    "security": "FAR EAST HOSPITALITY TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::BUSINESS UPDATES FOR THE QUARTER ENDED 30 SEPTEMBER 2026",
-    "timestamp": "29 Oct 2026 06:46 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZOG3CLZ7498AS3YP/f2974afd89ffa84727f69c2cb09d568987114669a1113a6031dc4713d1c288ac",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/KDYMF6M0L0BEYBU6/08aae402f0a478ddf8117cc61b019069aa32fcd42d5a104a2aa2c4b85af08252",
-    "company": "EQUINIX ASIA FINANCING CORPORATION PTE. LTD.",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "29 Oct 2026 05:00 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/KDYMF6M0L0BEYBU6/08aae402f0a478ddf8117cc61b019069aa32fcd42d5a104a2aa2c4b85af08252",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/SNKDSMB1RU3VG30S/2b5e478c406e6c43a9d7f3dec5b2a2a9ee87137b211205a1db45a6fd0889ee6e",
-    "company": "JSW HYDRO ENERGY LIMITED",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "28 Oct 2026 10:57 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/SNKDSMB1RU3VG30S/2b5e478c406e6c43a9d7f3dec5b2a2a9ee87137b211205a1db45a6fd0889ee6e",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
