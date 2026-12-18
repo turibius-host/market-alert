@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GG4R7323N5P8R8QJ/357a17eb5ca030cb66eb469c07f7da80332db69046dad75368fcb9d8fb01885a",
+    "company": "ZHENENG JINJIANG ENVIRONMENT HOLDING COMPANY LIMITED",
+    "security": "ZHENENG JINJIANG ENV HLDG CO",
+    "category": "Other Scheme of Arrangement",
+    "title": "Other Scheme of Arrangement::Despatch, Court Order Granting Leave to Convene Court Meeting and Update on Court Application",
+    "timestamp": "18 Dec 2026 07:16 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GG4R7323N5P8R8QJ/357a17eb5ca030cb66eb469c07f7da80332db69046dad75368fcb9d8fb01885a",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/EBW194YV8V8NE5AD/8db83faa9e27fee12e6b8add47587758b93df75590574b66a5669dcf3c84ca4b",
     "company": "META HEALTH LIMITED",
     "security": "META HEALTH LIMITED",
@@ -6278,18 +6291,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/3D1MXU6JWAVRAWRY/ec4b5f2173f1cfb6d877c803d78691afa4204d9dfdda14d38140886537e0116c",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GO446NAEEVBLDPS2/059aa2ba432ccbb6ff78d6d3219b9e08b7a285a52e25ce91e45081a296d70b35",
-    "company": "GOODMAN AUSTRALIA FINANCE PTY LIMITED",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Full Yearly Results",
-    "timestamp": "29 Oct 2026 09:18 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GO446NAEEVBLDPS2/059aa2ba432ccbb6ff78d6d3219b9e08b7a285a52e25ce91e45081a296d70b35",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
