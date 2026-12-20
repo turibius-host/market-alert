@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GBXD30NP2CRZ7MG4/bacd14ce856c297fa434c4aad6686006bb9d3518f9c386e6cf249da3caa3cec8",
+    "company": "NAM CHEONG LIMITED",
+    "security": "NAM CHEONG LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::NAM CHEONG SECURES UP TO 20-YEAR BUILD-AND-CHARTER CONTRACT WORTH APPROXIMATELY US$190 MILLION",
+    "timestamp": "21 Dec 2026 06:57 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GBXD30NP2CRZ7MG4/bacd14ce856c297fa434c4aad6686006bb9d3518f9c386e6cf249da3caa3cec8",
+    "rules": [
+      "Strategic / Business Development News"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZYJDS9MSGHHJZB42/8fd02bf99dceda862c35f3c96e4ab0b471a21fa101f01ae5a76c56d82cd9d701",
     "company": "OUE LIMITED",
     "security": "OUE LIMITED",
@@ -6281,18 +6294,6 @@
     "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
     "timestamp": "29 Oct 2026 02:37 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/CVMT8E9DF18UN1TV/9c03a8c1cac09b1abcfe24ef96084a1ba9f18faf2376e766d95c5213dbeef163",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/390PNZQ6OEHX67U6/2e75237ec4f061ac1b9252f6b26a1d1bb35e96b63e52647678347e0e80f44053",
-    "company": "DENSO CORPORATION",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "29 Oct 2026 02:35 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/390PNZQ6OEHX67U6/2e75237ec4f061ac1b9252f6b26a1d1bb35e96b63e52647678347e0e80f44053",
     "rules": [
       "Financial Results Release"
     ]
