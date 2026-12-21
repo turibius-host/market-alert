@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3W83JJULOVY71R03/a8deef61e198d8d59cd7eeb36a60f6560ac841f57b3a58a822cd80ed45ad2215",
+    "company": "OUE LIMITED",
+    "security": "OUE LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Acquisition of the Remaining 50% Equity Interests in CMJV and Riviera Sale Interests",
+    "timestamp": "21 Dec 2026 11:55 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3W83JJULOVY71R03/a8deef61e198d8d59cd7eeb36a60f6560ac841f57b3a58a822cd80ed45ad2215",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/2NWBXEEOSGKQSWC4/caf45093c3d20191a1086fdd8f31ab6458c228d141a9b9ca6f304d4549038c77",
     "company": "TUAN SING HOLDINGS LIMITED",
     "security": "TUAN SING HOLDINGS LIMITED",
@@ -6289,18 +6302,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/OGL5KPAX4RSOEOOY/4bca25c9194a930c1927449ee5c638a538cd6d7895eba70d06b935f045dbcad8",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/VIXMZSYBGI2TCX67/585ece993bcf2c70c49a582ab151e2e4aa207aaee9a5d905df6cdf16beb500ac",
-    "company": "DAIWA HOUSE ASSET MANAGEMENT ASIA PTE. LTD.",
-    "security": "DAIWA HOUSE LOGISTICS TRUST",
-    "category": "General Announcement",
-    "title": "General Announcement::Date of Release of Business Update",
-    "timestamp": "29 Oct 2026 05:38 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/VIXMZSYBGI2TCX67/585ece993bcf2c70c49a582ab151e2e4aa207aaee9a5d905df6cdf16beb500ac",
-    "rules": [
-      "Trading / Business / Delivery Update"
     ]
   }
 ]
