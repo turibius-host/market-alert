@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/2NWBXEEOSGKQSWC4/caf45093c3d20191a1086fdd8f31ab6458c228d141a9b9ca6f304d4549038c77",
+    "company": "TUAN SING HOLDINGS LIMITED",
+    "security": "TUAN SING HOLDINGS LIMITED",
+    "category": "Disclosure of Interest/ Changes in Interest",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Change in Interest of Director, Mdm Michelle Liem Mei Fung",
+    "timestamp": "21 Dec 2026 10:29 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2NWBXEEOSGKQSWC4/caf45093c3d20191a1086fdd8f31ab6458c228d141a9b9ca6f304d4549038c77",
+    "rules": [
+      "Watchlist: SingHoldings"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OKNFNZX5VL5JHNNN/4f37182aafbfbc106650684103ccbb148cdf9e4323dc9036fb5cc752d2a1a3e8",
+    "company": "TUAN SING HOLDINGS LIMITED",
+    "security": "TUAN SING HOLDINGS LIMITED",
+    "category": "Disclosure of Interest/ Changes in Interest",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Change in Interest of Director and CEO, Mr William Nursalim alias William Liem",
+    "timestamp": "21 Dec 2026 10:28 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OKNFNZX5VL5JHNNN/4f37182aafbfbc106650684103ccbb148cdf9e4323dc9036fb5cc752d2a1a3e8",
+    "rules": [
+      "Watchlist: SingHoldings"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/26TV24SWPBAXQYXW/9a1bb84b00997b45bc6a53e647dd2c852b0a00aa746024621650c4bb8548eb85",
     "company": "GEO ENERGY RESOURCES LIMITED",
     "security": "GEO ENERGY RESOURCES LIMITED",
@@ -6275,30 +6301,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/VIXMZSYBGI2TCX67/585ece993bcf2c70c49a582ab151e2e4aa207aaee9a5d905df6cdf16beb500ac",
     "rules": [
       "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/2KW5AAQQZE96XDP9/a5316cf658680a318ec957e95575716a7066ec9de055340c395896eb54761c25",
-    "company": "SHENG SIONG GROUP LTD.",
-    "security": "SHENG SIONG GROUP LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "29 Oct 2026 05:35 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2KW5AAQQZE96XDP9/a5316cf658680a318ec957e95575716a7066ec9de055340c395896eb54761c25",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/K8NBMR28Z8TK0SOY/31fdeb2d48f1185847638cccd3b3516cf730f1a1f9ffc177007b171540bd8010",
-    "company": "THE KANSAI ELECTRIC POWER COMPANY, INCORPORATED",
-    "security": "THEKANSAIEUS$500M5.037%B300226",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "29 Oct 2026 04:21 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/K8NBMR28Z8TK0SOY/31fdeb2d48f1185847638cccd3b3516cf730f1a1f9ffc177007b171540bd8010",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
