@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/26TV24SWPBAXQYXW/9a1bb84b00997b45bc6a53e647dd2c852b0a00aa746024621650c4bb8548eb85",
+    "company": "GEO ENERGY RESOURCES LIMITED",
+    "security": "GEO ENERGY RESOURCES LIMITED",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::Request for Trading Halt",
+    "timestamp": "21 Dec 2026 07:31 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/26TV24SWPBAXQYXW/9a1bb84b00997b45bc6a53e647dd2c852b0a00aa746024621650c4bb8548eb85",
+    "rules": [
+      "Watchlist: Geo Energy",
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8PGWX9IZTKD5MSFF/0f5059579fcfddcdd024bdfceae726e5ce77f0807e89ae176e4dc1095bd369ea",
+    "company": "ASPIAL LIFESTYLE LIMITED",
+    "security": "ASPIAL LIFESTYLE LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Cybersecurity Incident",
+    "timestamp": "21 Dec 2026 07:24 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8PGWX9IZTKD5MSFF/0f5059579fcfddcdd024bdfceae726e5ce77f0807e89ae176e4dc1095bd369ea",
+    "rules": [
+      "Watchlist: Aspial Lifestyle"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/GBXD30NP2CRZ7MG4/bacd14ce856c297fa434c4aad6686006bb9d3518f9c386e6cf249da3caa3cec8",
     "company": "NAM CHEONG LIMITED",
     "security": "NAM CHEONG LTD",
@@ -6270,30 +6297,6 @@
     "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
     "timestamp": "29 Oct 2026 04:21 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/K8NBMR28Z8TK0SOY/31fdeb2d48f1185847638cccd3b3516cf730f1a1f9ffc177007b171540bd8010",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/08DYN3GBXQN27K70/a5eb8bac7a121b3653e50c97ac60119f87cc4e67fc9c7296f58f1734b661f333",
-    "company": "RENESAS ELECTRONICS CORPORATION",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "29 Oct 2026 03:11 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/08DYN3GBXQN27K70/a5eb8bac7a121b3653e50c97ac60119f87cc4e67fc9c7296f58f1734b661f333",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/CVMT8E9DF18UN1TV/9c03a8c1cac09b1abcfe24ef96084a1ba9f18faf2376e766d95c5213dbeef163",
-    "company": "ANA HOLDINGS INC.",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "29 Oct 2026 02:37 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/CVMT8E9DF18UN1TV/9c03a8c1cac09b1abcfe24ef96084a1ba9f18faf2376e766d95c5213dbeef163",
     "rules": [
       "Financial Results Release"
     ]
