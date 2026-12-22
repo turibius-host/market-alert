@@ -1,5 +1,46 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZU1J30EEB9JIHOBE/28557fe6b5abc92db06b167ac02d207655886a93f09c15fe18a55b50a5bdf1d3",
+    "company": "ADVANCED SYSTEMS AUTOMATION LIMITED",
+    "security": "ADVANCEDSYSTEMS AUTOMATION",
+    "category": "Moratorium",
+    "title": "REPL::Moratorium::UPDATE ON LEGAL PROCEEDINGS WITH ZICO CAPITAL PTE LTD AND MORATORIUM APPLICATION",
+    "timestamp": "22 Dec 2026 11:11 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZU1J30EEB9JIHOBE/28557fe6b5abc92db06b167ac02d207655886a93f09c15fe18a55b50a5bdf1d3",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3Q8WC9E2572T2FRC/614da8ebce9b763309fb1ffcb16e20b4cbd522cc6ceb1265e6a9717d36e1bb20",
+    "company": "GEO ENERGY RESOURCES LIMITED",
+    "security": "GEO ENERGY RESOURCES LIMITED",
+    "category": "Request for Lifting of Trading Halt",
+    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
+    "timestamp": "22 Dec 2026 07:33 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3Q8WC9E2572T2FRC/614da8ebce9b763309fb1ffcb16e20b4cbd522cc6ceb1265e6a9717d36e1bb20",
+    "rules": [
+      "Watchlist: Geo Energy",
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BCQZB8XHPVLOP1A8/ee9ba206035bcb6942bcbb6cc7ebb408547651451a72cfcf268421a389647eda",
+    "company": "GEO ENERGY RESOURCES LIMITED",
+    "security": "GEO ENERGY RESOURCES LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::RESINVEST TO ACQUIRE 6.7% EQUITY STAKE IN MBJ FROM GEO ENERGY FOR US$100.5 MILLION",
+    "timestamp": "22 Dec 2026 07:30 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BCQZB8XHPVLOP1A8/ee9ba206035bcb6942bcbb6cc7ebb408547651451a72cfcf268421a389647eda",
+    "rules": [
+      "Watchlist: Geo Energy",
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/3W83JJULOVY71R03/a8deef61e198d8d59cd7eeb36a60f6560ac841f57b3a58a822cd80ed45ad2215",
     "company": "OUE LIMITED",
     "security": "OUE LIMITED",
@@ -6264,42 +6305,6 @@
     "title": "Financial Statements and Related Announcement::Third Quarter Results",
     "timestamp": "29 Oct 2026 06:16 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/H5USQHTIHG5MSLDL/7c24b55c597f2a63ff59d347db86ff22fe26dd8845b42ab59cabae29b2d93924",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/W29990D8EXJ1RKNA/fb81e8916002573ec8961633d037451a56820a3cab9a76deee7279f345091c10",
-    "company": "CHEMICAL INDUSTRIES (FAR EAST) LIMITED.",
-    "security": "CHEMICAL INDUSTRIES (F.E.) LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Profit Guidance",
-    "timestamp": "29 Oct 2026 05:57 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/W29990D8EXJ1RKNA/fb81e8916002573ec8961633d037451a56820a3cab9a76deee7279f345091c10",
-    "rules": [
-      "Profit Guidance / Profit Warning"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3AIVVBSFGPZO8KPG/b9cb9aa5aebc759e88eb391439964ea22496069a3cae1e5f96464c374da1955a",
-    "company": "MI MATERIAL HOLDING LIMITED",
-    "security": "MI MATERIAL HOLDING LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for the Third Quarter Ended 30 September 2026",
-    "timestamp": "29 Oct 2026 05:49 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3AIVVBSFGPZO8KPG/b9cb9aa5aebc759e88eb391439964ea22496069a3cae1e5f96464c374da1955a",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OGL5KPAX4RSOEOOY/4bca25c9194a930c1927449ee5c638a538cd6d7895eba70d06b935f045dbcad8",
-    "company": "TAKEDA PHARMACEUTICAL COMPANY LIMITED",
-    "security": "",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "29 Oct 2026 05:44 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OGL5KPAX4RSOEOOY/4bca25c9194a930c1927449ee5c638a538cd6d7895eba70d06b935f045dbcad8",
     "rules": [
       "Financial Results Release"
     ]
