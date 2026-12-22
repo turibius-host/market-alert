@@ -1,5 +1,83 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/00LSVN33AGYXZREV/aa9b8bf7d3201bb2d3725dce286fb379d75bc653d85e2febf8333648c3216fcb",
+    "company": "ZIXIN GROUP HOLDINGS LIMITED",
+    "security": "ZIXIN GROUP HOLDINGS LIMITED",
+    "category": "Placements",
+    "title": "Placements::Proposed Placement of 468,000,000 New Ordinary Shares - Receipt of Listing and Quotation Notice",
+    "timestamp": "22 Dec 2026 07:11 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/00LSVN33AGYXZREV/aa9b8bf7d3201bb2d3725dce286fb379d75bc653d85e2febf8333648c3216fcb",
+    "rules": [
+      "Rights Issue / Placement / Fundraising"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/RHZEN7GX5AFEZ77R/dc94799279e66814465855a017866801afe1799d7fc041a1f3947d7b58ca28bf",
+    "company": "ZICO HOLDINGS INC.",
+    "security": "ZICO HOLDINGS INC.",
+    "category": "General Announcement",
+    "title": "General Announcement::Update on legal proceedings in relation to a subsidiary",
+    "timestamp": "22 Dec 2026 06:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/RHZEN7GX5AFEZ77R/dc94799279e66814465855a017866801afe1799d7fc041a1f3947d7b58ca28bf",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BM3GTT5GYOM4FCSK/42d24381543b5818a59ce8b1267c8b6d60ccc5eb1d98166274049347b89c3cad",
+    "company": "OTS HOLDINGS LIMITED",
+    "security": "OTS HOLDINGS LIMITED",
+    "category": "Other Scheme of Arrangement",
+    "title": "Other Scheme of Arrangement::Responses to Questions Received from a Scheme Shareholder",
+    "timestamp": "22 Dec 2026 06:07 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BM3GTT5GYOM4FCSK/42d24381543b5818a59ce8b1267c8b6d60ccc5eb1d98166274049347b89c3cad",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1N4UJJW2WOBVNHN9/e11b3744dbdced05ae2600e38235b7c57168bfd5acf266f14b96a427a84b4c96",
+    "company": "ULTRAGREEN.AI LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::CHANGES TO EXECUTIVE LEADERSHIP TEAM",
+    "timestamp": "22 Dec 2026 05:59 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1N4UJJW2WOBVNHN9/e11b3744dbdced05ae2600e38235b7c57168bfd5acf266f14b96a427a84b4c96",
+    "rules": [
+      "Watchlist: UltraGreen.ai"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/VI7UBDADJTY3TQEI/0c40f50f6affc3ad49557e661a13a3dc32ba86c392a83c58d58df92ce25726b1",
+    "company": "ULTRAGREEN.AI LIMITED",
+    "security": "MULTIPLE",
+    "category": "Announcement of Cessation",
+    "title": "Change - Announcement of Cessation::Cessation of Chief Operating Officer - Declan Cassells",
+    "timestamp": "22 Dec 2026 05:55 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/VI7UBDADJTY3TQEI/0c40f50f6affc3ad49557e661a13a3dc32ba86c392a83c58d58df92ce25726b1",
+    "rules": [
+      "Watchlist: UltraGreen.ai"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9Z29252GRSFSCVS5/eaa30593a2c60634e924e742235c2304c2c95205189015f6f44d10e2ba70813b",
+    "company": "ULTRAGREEN.AI LIMITED",
+    "security": "MULTIPLE",
+    "category": "Announcement of Cessation",
+    "title": "Change - Announcement of Cessation::Cessation of Chief Commercial Officer, Americas - Michael Broome",
+    "timestamp": "22 Dec 2026 05:55 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9Z29252GRSFSCVS5/eaa30593a2c60634e924e742235c2304c2c95205189015f6f44d10e2ba70813b",
+    "rules": [
+      "Watchlist: UltraGreen.ai"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZU1J30EEB9JIHOBE/28557fe6b5abc92db06b167ac02d207655886a93f09c15fe18a55b50a5bdf1d3",
     "company": "ADVANCED SYSTEMS AUTOMATION LIMITED",
     "security": "ADVANCEDSYSTEMS AUTOMATION",
@@ -6235,78 +6313,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/T0HCN9SID5Z34WCJ/f3f04a33bed9c6719cbb707cc8e4454e60412cfe1c5bff885a98da196eadfb4a",
     "rules": [
       "Major Contract / Litigation"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/NY5FJT4FQMR4MYLI/53ed9a32997bfba32769bc243288b3d07c6240c921ebe45eff9c688f6acd7454",
-    "company": "KEPPEL LTD.",
-    "security": "KEPPEL LTD.",
-    "category": "General Announcement",
-    "title": "General Announcement::Keppel 3Q & 9M 2026 Business Update - Media & Analysts Conference Call Transcript",
-    "timestamp": "29 Oct 2026 10:14 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/NY5FJT4FQMR4MYLI/53ed9a32997bfba32769bc243288b3d07c6240c921ebe45eff9c688f6acd7454",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/G1UP1D13VTG2B449/f03f8eed1704ee7371359a80e16d99dda552a29a7678af281c60e7130d210951",
-    "company": "EINDEC CORPORATION LIMITED",
-    "security": "EINDEC CORPORATION LIMITED",
-    "category": "Placements",
-    "title": "Placements::Proposed Placement of 25,632,600 New Ordinary Shares in the Share Capital of the Company",
-    "timestamp": "29 Oct 2026 08:37 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/G1UP1D13VTG2B449/f03f8eed1704ee7371359a80e16d99dda552a29a7678af281c60e7130d210951",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YZ3ZO3A44Z10DQHI/23157faafad9b650ac216af45090d2233da3f72237770e40255b5603a744b2e3",
-    "company": "ZIXIN GROUP HOLDINGS LIMITED",
-    "security": "ZIXIN GROUP HOLDINGS LIMITED",
-    "category": "Bonus Issue/ Capitalisation Issue",
-    "title": "REPL::Bonus Issue/ Capitalisation Issue::Mandatory",
-    "timestamp": "29 Oct 2026 08:01 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YZ3ZO3A44Z10DQHI/23157faafad9b650ac216af45090d2233da3f72237770e40255b5603a744b2e3",
-    "rules": [
-      "Bonus Issue / Capitalisation Issue"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/KKS9GJ2A2KGH3VWO/6b6443ee0b4cd875226df89d3edf6885f278a698dd40c13b98be8a32c79d11a5",
-    "company": "YTL STARHILL GLOBAL REIT MANAGEMENT LIMITED",
-    "security": "STARHILL GLOBAL REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::First Quarter FY 2026/27 Business Updates",
-    "timestamp": "29 Oct 2026 06:44 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/KKS9GJ2A2KGH3VWO/6b6443ee0b4cd875226df89d3edf6885f278a698dd40c13b98be8a32c79d11a5",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/IDA7JB5XCQ9QVGVP/b5a60b3cafd9d95dbb6f477d6d5c6e0f3e8b0ed76fa7a33228225ac6f0a4d1ee",
-    "company": "NETLINK NBN MANAGEMENT PTE. LTD.",
-    "security": "NETLINK NBN TRUST",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "29 Oct 2026 06:24 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IDA7JB5XCQ9QVGVP/b5a60b3cafd9d95dbb6f477d6d5c6e0f3e8b0ed76fa7a33228225ac6f0a4d1ee",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/H5USQHTIHG5MSLDL/7c24b55c597f2a63ff59d347db86ff22fe26dd8845b42ab59cabae29b2d93924",
-    "company": "THAI BEVERAGE PUBLIC CO LTD",
-    "security": "THAI BEVERAGE PUBLIC CO LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "29 Oct 2026 06:16 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/H5USQHTIHG5MSLDL/7c24b55c597f2a63ff59d347db86ff22fe26dd8845b42ab59cabae29b2d93924",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
