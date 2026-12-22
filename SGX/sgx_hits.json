@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9MH0HEQWEN3T7IE6/e095f86c4d57dcce6cf187a2a4313c5265f28f13abd543fa3c894ad2e895011b",
+    "company": "COUNTRY GARDEN HOLDINGS COMPANY LIMITED",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::PERIODIC UPDATES IN RELATION TO THE ACTIONS TAKEN BY THE CO. IN RESOLVING THE DISCLAIMER OF OPINION",
+    "timestamp": "22 Dec 2026 10:20 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9MH0HEQWEN3T7IE6/e095f86c4d57dcce6cf187a2a4313c5265f28f13abd543fa3c894ad2e895011b",
+    "rules": [
+      "Credit Rating / Going Concern / Audit Qualification"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/WNA8FHVVU6GY00GA/3c09332687e831e154770f29272cdc84e009a07f2eedd73c7c7b3b971d028d4a",
+    "company": "NATURAL COOL HOLDINGS LIMITED",
+    "security": "NATURAL COOL HOLDINGS LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::THE PROPOSED ACQUISITION OF PROPERTY LOCATED AT JOHOR, MALAYSIA",
+    "timestamp": "22 Dec 2026 07:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/WNA8FHVVU6GY00GA/3c09332687e831e154770f29272cdc84e009a07f2eedd73c7c7b3b971d028d4a",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/00LSVN33AGYXZREV/aa9b8bf7d3201bb2d3725dce286fb379d75bc653d85e2febf8333648c3216fcb",
     "company": "ZIXIN GROUP HOLDINGS LIMITED",
     "security": "ZIXIN GROUP HOLDINGS LIMITED",
@@ -6289,30 +6315,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/CBSN2B6U7O5VNW21/bca553cc4165601412f3265e77d3df9b21f6ee8b22d528f8e22a09248ee4b7d3",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/0DU4NTI83S3SEJ3M/0c7363be7185f3d6e6e03a0731bbd916a66b7672b94be2278fb914744d1a2864",
-    "company": "AJJ MEDTECH HOLDINGS LIMITED",
-    "security": "AJJ MEDTECH HOLDINGS LIMITED",
-    "category": "Placements",
-    "title": "Placements::COMPLETION OF THE PROPOSED PLACEMENT OF AN AGGREGATE OF 150,227,273 NEW ORDINARY SHARES",
-    "timestamp": "30 Oct 2026 12:05 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/0DU4NTI83S3SEJ3M/0c7363be7185f3d6e6e03a0731bbd916a66b7672b94be2278fb914744d1a2864",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/T0HCN9SID5Z34WCJ/f3f04a33bed9c6719cbb707cc8e4454e60412cfe1c5bff885a98da196eadfb4a",
-    "company": "ADVANCED SYSTEMS AUTOMATION LIMITED",
-    "security": "ADVANCEDSYSTEMS AUTOMATION",
-    "category": "General Announcement",
-    "title": "General Announcement::Update on Legal Proceedings Against Zico Capital Pte Ltd",
-    "timestamp": "29 Oct 2026 11:04 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/T0HCN9SID5Z34WCJ/f3f04a33bed9c6719cbb707cc8e4454e60412cfe1c5bff885a98da196eadfb4a",
-    "rules": [
-      "Major Contract / Litigation"
     ]
   }
 ]
