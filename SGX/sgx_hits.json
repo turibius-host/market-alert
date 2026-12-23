@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/DOFUJBVQPK2WQBY9/9ca6f9fc5fd3f3e3dfbbbfa6bceec3cfd1b4e6f52adbff78c9db5195e30eb66f",
+    "company": "IPS SECUREX HOLDINGS LIMITED",
+    "security": "IPS SECUREX HOLDINGS LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::IPS Securex Awarded Contract of Approximately S$1 Million",
+    "timestamp": "23 Dec 2026 11:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/DOFUJBVQPK2WQBY9/9ca6f9fc5fd3f3e3dfbbbfa6bceec3cfd1b4e6f52adbff78c9db5195e30eb66f",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/1ZARLBQ4LFN8OK75/47e0c5805a89dd05beed30c506733568d33924eafe20339a7a6e79dd761a99d7",
     "company": "BIOCON BIOLOGICS UK PLC",
     "security": "MULTIPLE",
@@ -6308,18 +6321,6 @@
     "title": "Financial Statements and Related Announcement::Half Yearly Results",
     "timestamp": "30 Oct 2026 05:44 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/JC6QXUHUPAE3XQ0D/bc2fdef69c2e90909da9e641d38412082b765a3a16ea9a87c2dc1da817fb9033",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/JU5FHD0IQ47Q1YXQ/9bd22aba9fd141b904c5c893f2b53df3531c7495d14cd793a2bbd750e39a6d60",
-    "company": "KYUSHU ELECTRIC POWER COMPANY, INCORPORATED",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "30 Oct 2026 03:27 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/JU5FHD0IQ47Q1YXQ/9bd22aba9fd141b904c5c893f2b53df3531c7495d14cd793a2bbd750e39a6d60",
     "rules": [
       "Financial Results Release"
     ]
