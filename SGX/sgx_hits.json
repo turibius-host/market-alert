@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/HTWPJQM8R0B0I3HI/a30b676b5ea1db6778cab2ff0d0c42853d16a7f7b57659baf502932e882f94f4",
+    "company": "RELIANCE INDUSTRIES LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::Announcement under Regulation 30 (LODR)-Credit Rating",
+    "timestamp": "23 Dec 2026 02:50 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/HTWPJQM8R0B0I3HI/a30b676b5ea1db6778cab2ff0d0c42853d16a7f7b57659baf502932e882f94f4",
+    "rules": [
+      "Credit Rating / Going Concern / Audit Qualification"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/12U41FHDKU538XA4/663dfad64dabfcff999abe120ade478b9d06cfc661aeef7a359c38cce8c53629",
+    "company": "KOH BROTHERS GROUP LIMITED",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::KBEE - Update on Legal Proceedings - Full and Final Settlement of SCA Arbitration",
+    "timestamp": "23 Dec 2026 12:20 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/12U41FHDKU538XA4/663dfad64dabfcff999abe120ade478b9d06cfc661aeef7a359c38cce8c53629",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/135B515G2U3K1YKB/0e579bc7cbbcec6554f17a9366125390541544183f16f2be857357ac87998fcb",
     "company": "EMBRACING FUTURE HOLDINGS LIMITED",
     "security": "EMBRACING FUTURE HOLDINGS LTD",
@@ -6291,30 +6317,6 @@
     "title": "Financial Statements and Related Announcement::Half Yearly Results",
     "timestamp": "30 Oct 2026 02:13 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/EUMHZEUFBTRJ9J1Q/0085aca42e6d0f53fa8a6d5326b782af70c2117b60b6900d2226b41269ba9f50",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ED2J2XJ0NUIDBBRF/1d1c61916cd384009ecfd40a36fa7a514899606112795a51a5e83ad59fc0ae4d",
-    "company": "NETLINK NBN MANAGEMENT PTE. LTD.",
-    "security": "NETLINK NBN TRUST",
-    "category": "Financial Statements",
-    "title": "REPL::Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "30 Oct 2026 12:04 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ED2J2XJ0NUIDBBRF/1d1c61916cd384009ecfd40a36fa7a514899606112795a51a5e83ad59fc0ae4d",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/LSJ7ZW7Y62L0V94I/9b092e340ca2eebf2b75602c65616dc745bead5cab27f9126bb7167c28ed2a22",
-    "company": "TOYOTA INDUSTRIES CORPORATION",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "30 Oct 2026 08:28 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LSJ7ZW7Y62L0V94I/9b092e340ca2eebf2b75602c65616dc745bead5cab27f9126bb7167c28ed2a22",
     "rules": [
       "Financial Results Release"
     ]
