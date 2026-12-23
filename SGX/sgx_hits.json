@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/135B515G2U3K1YKB/0e579bc7cbbcec6554f17a9366125390541544183f16f2be857357ac87998fcb",
+    "company": "EMBRACING FUTURE HOLDINGS LIMITED",
+    "security": "EMBRACING FUTURE HOLDINGS LTD",
+    "category": "Request for Trading Halt",
+    "title": "Request for Trading Halt::TRADING HALT",
+    "timestamp": "23 Dec 2026 07:35 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/135B515G2U3K1YKB/0e579bc7cbbcec6554f17a9366125390541544183f16f2be857357ac87998fcb",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8LQNXTUBNXUIAOLV/8eed0ba0059840f2e9fbe0276604624f3848b6cfd3a1046cd45e8c709ac60d97",
+    "company": "KOH BROTHERS ECO ENGINEERING LIMITED",
+    "security": "KOH BROTHERS ECO ENGG LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::UPDATE ON LEGAL PROCEEDINGS - FULL AND FINAL SETTLEMENT OF SCA ARBITRATION",
+    "timestamp": "23 Dec 2026 07:17 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8LQNXTUBNXUIAOLV/8eed0ba0059840f2e9fbe0276604624f3848b6cfd3a1046cd45e8c709ac60d97",
+    "rules": [
+      "Major Contract / Litigation"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/9MH0HEQWEN3T7IE6/e095f86c4d57dcce6cf187a2a4313c5265f28f13abd543fa3c894ad2e895011b",
     "company": "COUNTRY GARDEN HOLDINGS COMPANY LIMITED",
     "security": "",
@@ -6289,30 +6315,6 @@
     "title": "Financial Statements and Related Announcement::Half Yearly Results",
     "timestamp": "30 Oct 2026 08:28 AM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/LSJ7ZW7Y62L0V94I/9b092e340ca2eebf2b75602c65616dc745bead5cab27f9126bb7167c28ed2a22",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/AA1OH9QDDHPFYLJ2/4a7e92c15a28ad078a9a11ea289ce95b2614f7ba563307b2fc26a2f8269697d8",
-    "company": "KOH BROTHERS ECO ENGINEERING LIMITED",
-    "security": "KOH BROTHERS ECO ENGG LIMITED",
-    "category": "Request for Trading Halt",
-    "title": "Request for Trading Halt::Request for Trading Halt",
-    "timestamp": "30 Oct 2026 07:32 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/AA1OH9QDDHPFYLJ2/4a7e92c15a28ad078a9a11ea289ce95b2614f7ba563307b2fc26a2f8269697d8",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/CBSN2B6U7O5VNW21/bca553cc4165601412f3265e77d3df9b21f6ee8b22d528f8e22a09248ee4b7d3",
-    "company": "MPACT MANAGEMENT LTD.",
-    "security": "MAPLETREE PANASIA COM TRUST",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "30 Oct 2026 06:58 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/CBSN2B6U7O5VNW21/bca553cc4165601412f3265e77d3df9b21f6ee8b22d528f8e22a09248ee4b7d3",
     "rules": [
       "Financial Results Release"
     ]
