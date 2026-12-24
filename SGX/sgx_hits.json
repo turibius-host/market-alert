@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/TNPONIP2PEU9C7EU/981f1a92656b3f95f9501d5a26eba5be41e5119e868c6a43b455937b50361d6d",
+    "company": "AOZORA BANK, LTD.",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Aozora Announces Acquisition of Shares in Alpen Co. Ltd. Code 3028",
+    "timestamp": "24 Dec 2026 05:05 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/TNPONIP2PEU9C7EU/981f1a92656b3f95f9501d5a26eba5be41e5119e868c6a43b455937b50361d6d",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/N52QQ0AOGDNRU8S6/51c5202c8776c3b21827515d7f47ac072978d8070b83af22dec527dda0daa1e6",
+    "company": "MENCAST HOLDINGS LTD.",
+    "security": "MENCAST HOLDINGS LTD.",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Disposal of 42B Penjuru Road, Singapore 609163 - Further Extension of Long Stop Date",
+    "timestamp": "24 Dec 2026 03:54 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/N52QQ0AOGDNRU8S6/51c5202c8776c3b21827515d7f47ac072978d8070b83af22dec527dda0daa1e6",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/3KHGB5CQPXKHF2E1/1dbe2d5a8d960c3edcc1b3044d2082a4c49183f395fb348bcad8f7b96a93a941",
     "company": "BOROO INVESTMENTS PTE. LTD.",
     "security": "MULTIPLE",
@@ -6299,30 +6325,6 @@
     "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
     "timestamp": "30 Oct 2026 05:50 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/D8C95Z6N6CBOPP6M/47bb8e46c7736d100c365886629476a492410d1e9fd48462a9b8d4c9002fe71a",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ABY0KW6PIBMIUXIZ/04dae50cb58e2e14946df436e27b3590ac5a5797f4059e1d8d0b45158cc78cca",
-    "company": "KSH HOLDINGS LIMITED",
-    "security": "KSH HOLDINGS LIMITED",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Notification of Results Release",
-    "timestamp": "30 Oct 2026 05:48 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ABY0KW6PIBMIUXIZ/04dae50cb58e2e14946df436e27b3590ac5a5797f4059e1d8d0b45158cc78cca",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/N4OB6IOGVHCF90U4/a1cbdf09c9b6d13c382f8a0e580b48545572c8a78e7a80b64ca6d5cfb431f446",
-    "company": "THE CHUGOKU ELECTRIC POWER COMPANY, INCORPORATED",
-    "security": "THECHUGOKUUSD500M5.742%B350114",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "30 Oct 2026 05:46 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/N4OB6IOGVHCF90U4/a1cbdf09c9b6d13c382f8a0e580b48545572c8a78e7a80b64ca6d5cfb431f446",
     "rules": [
       "Financial Results Release"
     ]
