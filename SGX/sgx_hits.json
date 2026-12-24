@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3KHGB5CQPXKHF2E1/1dbe2d5a8d960c3edcc1b3044d2082a4c49183f395fb348bcad8f7b96a93a941",
+    "company": "BOROO INVESTMENTS PTE. LTD.",
+    "security": "MULTIPLE",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Boroo closes acquisition of Victoria Gold Corp",
+    "timestamp": "24 Dec 2026 07:48 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3KHGB5CQPXKHF2E1/1dbe2d5a8d960c3edcc1b3044d2082a4c49183f395fb348bcad8f7b96a93a941",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/RICUBMSDS3KRD9KX/dadd8e16125d6c33094350ef0bb4d9cbb7b226486d9f500b12f6b69ae48bbf7e",
+    "company": "CONCORD NEW ENERGY GROUP LIMITED",
+    "security": "CONCORD NEW ENERGY GROUP",
+    "category": "General Announcement",
+    "title": "General Announcement::SUPPLEMENTAL ANNOUNCEMENT ON DISCLOSEABLE TRANSACTION - DISPOSAL OF TARGET COMPANY",
+    "timestamp": "24 Dec 2026 07:43 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/RICUBMSDS3KRD9KX/dadd8e16125d6c33094350ef0bb4d9cbb7b226486d9f500b12f6b69ae48bbf7e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/DOFUJBVQPK2WQBY9/9ca6f9fc5fd3f3e3dfbbbfa6bceec3cfd1b4e6f52adbff78c9db5195e30eb66f",
     "company": "IPS SECUREX HOLDINGS LIMITED",
     "security": "IPS SECUREX HOLDINGS LIMITED",
@@ -6297,30 +6323,6 @@
     "title": "Financial Statements and Related Announcement::Half Yearly Results",
     "timestamp": "30 Oct 2026 05:46 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/N4OB6IOGVHCF90U4/a1cbdf09c9b6d13c382f8a0e580b48545572c8a78e7a80b64ca6d5cfb431f446",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/67EJ646VSRBO9O6Q/353709c8b6825d88a89636d651e6284fa605e9944f1e7a73d09080932a9c09f9",
-    "company": "FAR EAST ORCHARD LIMITED",
-    "security": "FAR EAST ORCHARD LIMITED",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::COMPLETION OF THE ACQUISITION OF SHARES IN THE MANAGERS OF FAR EAST HOSPITALITY TRUST",
-    "timestamp": "30 Oct 2026 05:45 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/67EJ646VSRBO9O6Q/353709c8b6825d88a89636d651e6284fa605e9944f1e7a73d09080932a9c09f9",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/JC6QXUHUPAE3XQ0D/bc2fdef69c2e90909da9e641d38412082b765a3a16ea9a87c2dc1da817fb9033",
-    "company": "HOKKAIDO ELECTRIC POWER COMPANY, INCORPORATED",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "30 Oct 2026 05:44 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/JC6QXUHUPAE3XQ0D/bc2fdef69c2e90909da9e641d38412082b765a3a16ea9a87c2dc1da817fb9033",
     "rules": [
       "Financial Results Release"
     ]
