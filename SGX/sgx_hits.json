@@ -1,5 +1,70 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GM0RCCLR9BLLTI0I/af370f82033946aa9ce101e5e406edf9c10b2df00f29d71d416543f18c0b3217",
+    "company": "AUTAGCO LTD.",
+    "security": "AUTAGCO LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Acquisition of Yess Ventures Enterprise Sdn. Bhd. - Supplemental SPA",
+    "timestamp": "24 Dec 2026 10:14 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GM0RCCLR9BLLTI0I/af370f82033946aa9ce101e5e406edf9c10b2df00f29d71d416543f18c0b3217",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3YAFAV9G40GN2HD3/79d8e2d2c9638c4aeadd6e2b2e7c34f4d736e0290f6bb63634ff676e271255fc",
+    "company": "GREENKO WIND PROJECTS (MAURITIUS) LTD",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "24 Dec 2026 07:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3YAFAV9G40GN2HD3/79d8e2d2c9638c4aeadd6e2b2e7c34f4d736e0290f6bb63634ff676e271255fc",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GT014O4YPXBN46T6/73fa3d82ccdad1a725021121576986bd6b8f365acd93a3d76f5054daa81873b2",
+    "company": "GREENKO POWER II LIMITED",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "24 Dec 2026 07:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GT014O4YPXBN46T6/73fa3d82ccdad1a725021121576986bd6b8f365acd93a3d76f5054daa81873b2",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/P1ZD1HNAW1J5EC33/b1f9407822777d8df76011afa27e5146f261079568da198150a2b6762fabe0cd",
+    "company": "SINOCLOUD GROUP LIMITED",
+    "security": "SINOCLOUD GRP LIMITED",
+    "category": "Announcement in Relation to Regulatory Actions by SGX and/ or Other Authorities",
+    "title": "Announcement in Relation to Regulatory Actions by SGX and/or Other Authorities::Notification of Delisting",
+    "timestamp": "24 Dec 2026 06:58 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/P1ZD1HNAW1J5EC33/b1f9407822777d8df76011afa27e5146f261079568da198150a2b6762fabe0cd",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/JRMSU04TW2Z4OM1W/aaacb9e51631e7b001e86b29d92709f26d6cf7f37eb5eb347e6994d2cada57aa",
+    "company": "CONCORD NEW ENERGY GROUP LIMITED",
+    "security": "CONCORD NEW ENERGY GROUP",
+    "category": "General Announcement",
+    "title": "General Announcement::DISCLOSEABLE TRANSACTION - DISPOSAL OF PROJECT COMPANIES",
+    "timestamp": "24 Dec 2026 06:16 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/JRMSU04TW2Z4OM1W/aaacb9e51631e7b001e86b29d92709f26d6cf7f37eb5eb347e6994d2cada57aa",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/TNPONIP2PEU9C7EU/981f1a92656b3f95f9501d5a26eba5be41e5119e868c6a43b455937b50361d6d",
     "company": "AOZORA BANK, LTD.",
     "security": "",
@@ -6267,66 +6332,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/3J55Q10NVTZ58UE8/494a66635e45901d8eed481bf344817b94011c54793ff9ae235102e19efb1460",
     "rules": [
       "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/H3NWJIDI98CUSG4R/b4fe17718c297dd8a9c452d859cc9b15dfddc1487e36b5df5cd21129b58ccc40",
-    "company": "BROMAT HOLDINGS LTD",
-    "security": "BROMAT HOLDINGS LTD",
-    "category": "Placements",
-    "title": "Placements::Proposed Placement of 32,896,471 Shares in the Capital of the Company - Extension of Long-Stop Date",
-    "timestamp": "30 Oct 2026 06:37 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/H3NWJIDI98CUSG4R/b4fe17718c297dd8a9c452d859cc9b15dfddc1487e36b5df5cd21129b58ccc40",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5D4EY9N55P8OTX53/9ed88478e015dbad50013bc898172f918b658e1d963c0d0bae592d15a5a9ca7e",
-    "company": "OUE LIMITED",
-    "security": "OUE LIMITED",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Completion of Proposed Acquisition of Crowne Plaza Changi Airport",
-    "timestamp": "30 Oct 2026 06:29 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5D4EY9N55P8OTX53/9ed88478e015dbad50013bc898172f918b658e1d963c0d0bae592d15a5a9ca7e",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9S51LRTVN06KCZDA/c829ca8def6fa691cab7e0539aaa5a3ac8a09b84c167c98db86f424b37915579",
-    "company": "OUE LIMITED",
-    "security": "OUE LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::OUE REIT - Completion of Divestment of Crowne Plaza Changi Airport",
-    "timestamp": "30 Oct 2026 06:28 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9S51LRTVN06KCZDA/c829ca8def6fa691cab7e0539aaa5a3ac8a09b84c167c98db86f424b37915579",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/VVERCQ3J17FMQD5T/4d6f1edc651821772085e44d7a20c7c73f159de26b01167957d3bbbc0816f57c",
-    "company": "OUE REIT MANAGEMENT PTE. LTD.",
-    "security": "OUE REIT",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Completion of Divestment of Crowne Plaza Changi Airport",
-    "timestamp": "30 Oct 2026 06:26 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/VVERCQ3J17FMQD5T/4d6f1edc651821772085e44d7a20c7c73f159de26b01167957d3bbbc0816f57c",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/D8C95Z6N6CBOPP6M/47bb8e46c7736d100c365886629476a492410d1e9fd48462a9b8d4c9002fe71a",
-    "company": "KIOXIA HOLDINGS CORPORATION",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "30 Oct 2026 05:50 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/D8C95Z6N6CBOPP6M/47bb8e46c7736d100c365886629476a492410d1e9fd48462a9b8d4c9002fe71a",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
