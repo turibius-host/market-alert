@@ -1,5 +1,83 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/7TU1PQX6EINK5TF3/fb31e95c11a6b27729d577be5fc39254c9158226f67023e8fd4f359d4c3c55b8",
+    "company": "WILMAR INTERNATIONAL LIMITED",
+    "security": "WILMAR INTERNATIONAL LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Acquisition of Cosumar's 45% interest in Wilmaco",
+    "timestamp": "25 Dec 2026 06:00 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/7TU1PQX6EINK5TF3/fb31e95c11a6b27729d577be5fc39254c9158226f67023e8fd4f359d4c3c55b8",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6EIIR87G556171X3/32b60ab1c86657af2b76c028be6d0c6b222368e8078c9b44b8ca09e08101a6e8",
+    "company": "JAPAN POST INSURANCE CO., LTD.",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning Commencement of Acquisition of Treasury Stock through Trading on Auction Market",
+    "timestamp": "25 Dec 2026 03:39 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6EIIR87G556171X3/32b60ab1c86657af2b76c028be6d0c6b222368e8078c9b44b8ca09e08101a6e8",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/1K773PPTP9IGQQWE/e62347a690abe6307ea06f999ecbd20aedff67a0e350d717381b01092d0adb8e",
+    "company": "JAPAN POST INSURANCE CO., LTD.",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning the Result of the Acquisition of Treasury Stock through ToSTNeT-3",
+    "timestamp": "25 Dec 2026 03:37 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/1K773PPTP9IGQQWE/e62347a690abe6307ea06f999ecbd20aedff67a0e350d717381b01092d0adb8e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/VJBNUAGOVD8CX0SG/6d0270ea189b6a74c668325f6e89438497099a0e4f2049022783a3e199643215",
+    "company": "JAPAN POST INSURANCE CO., LTD.",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning the Acquisition of Treasury Stock through ToSTNeT-3",
+    "timestamp": "25 Dec 2026 03:36 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/VJBNUAGOVD8CX0SG/6d0270ea189b6a74c668325f6e89438497099a0e4f2049022783a3e199643215",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/G8B4OCJ037KQBE54/4d942c7e1492aacdeb3d4e48097546fb7330e65dfe3a3f66659a610b7966d55e",
+    "company": "SHIMIZU CORPORATION",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::Notice Concerning the Status and Completion of Share Buybacks",
+    "timestamp": "25 Dec 2026 02:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/G8B4OCJ037KQBE54/4d942c7e1492aacdeb3d4e48097546fb7330e65dfe3a3f66659a610b7966d55e",
+    "rules": [
+      "Share Buyback"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/T7SR1QQB8TIJ5BN9/0c3311681b95f5fb01defacd18c3a599a5884c569215412a8375f7038a446309",
+    "company": "OSG CORPORATION",
+    "security": "OSG CORP JPY22B Z301220",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Full Yearly Results",
+    "timestamp": "25 Dec 2026 02:33 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/T7SR1QQB8TIJ5BN9/0c3311681b95f5fb01defacd18c3a599a5884c569215412a8375f7038a446309",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/GM0RCCLR9BLLTI0I/af370f82033946aa9ce101e5e406edf9c10b2df00f29d71d416543f18c0b3217",
     "company": "AUTAGCO LTD.",
     "security": "AUTAGCO LTD",
@@ -6260,78 +6338,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/TB8RKE3FDOXSL6MP/919877f48ef1bac36aa7a228b53eded352465e9380e9916628122cfd8c984ee0",
     "rules": [
       "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/39O0XQDLGR1X0HWD/a399bd4d893a81a8713fe04aa83f6b6f2d278b5eb94b98f1b3fd1f61a73403c4",
-    "company": "LHN LIMITED",
-    "security": "LHN LIMITED",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Completion of Disposal of Indirect Interest in Metropolitan Parking Pte. Ltd.",
-    "timestamp": "30 Oct 2026 08:22 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/39O0XQDLGR1X0HWD/a399bd4d893a81a8713fe04aa83f6b6f2d278b5eb94b98f1b3fd1f61a73403c4",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/TAW60SX7TA50KV3H/1839d9f12d84403a51e382fc6b49e4781e30602f409ea9bf3c5d210c14997075",
-    "company": "DAIWA HOUSE ASSET MANAGEMENT ASIA PTE. LTD.",
-    "security": "DAIWA HOUSE LOGISTICS TRUST",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Proposed Divestment of DPL Sendai Port and Acquisition of a Freehold Logistics Property in Japan",
-    "timestamp": "30 Oct 2026 07:50 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/TAW60SX7TA50KV3H/1839d9f12d84403a51e382fc6b49e4781e30602f409ea9bf3c5d210c14997075",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZPV46HEMSUDHVL78/43711b89fb1f977750ade660da2a0d084eaa8589eb65711a5d9401a64b994792",
-    "company": "DBS TRUSTEE LIMITED (TRUSTEE OF LENDLEASE GLOBAL COMMERCIAL REIT)",
-    "security": "MULTIPLE",
-    "category": "General Announcement",
-    "title": "General Announcement::1Q FY2027 Business Update",
-    "timestamp": "30 Oct 2026 07:43 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZPV46HEMSUDHVL78/43711b89fb1f977750ade660da2a0d084eaa8589eb65711a5d9401a64b994792",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YX3ZBN1L9H9XEHXN/36db23ff02c65650194187731251070fd53da21e682af3e5ab78ba23eb6fb5f6",
-    "company": "LENDLEASE GLOBAL COMMERCIAL TRUST MANAGEMENT PTE. LTD.",
-    "security": "LENDLEASE GLOBAL COMMERCIAL REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::1Q FY2027 Business Update",
-    "timestamp": "30 Oct 2026 07:40 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YX3ZBN1L9H9XEHXN/36db23ff02c65650194187731251070fd53da21e682af3e5ab78ba23eb6fb5f6",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8DM1FWND2D3TF9MK/7713972a28b0843c9c5025f40a246159752716a578ef9e6f6831292889129acd",
-    "company": "BANK OF BARODA",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "30 Oct 2026 07:39 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8DM1FWND2D3TF9MK/7713972a28b0843c9c5025f40a246159752716a578ef9e6f6831292889129acd",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3J55Q10NVTZ58UE8/494a66635e45901d8eed481bf344817b94011c54793ff9ae235102e19efb1460",
-    "company": "AUTAGCO LTD.",
-    "security": "AUTAGCO LTD",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Extension of Long-Stop Date",
-    "timestamp": "30 Oct 2026 07:10 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3J55Q10NVTZ58UE8/494a66635e45901d8eed481bf344817b94011c54793ff9ae235102e19efb1460",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
