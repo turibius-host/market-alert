@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/AUUXW6ZJF1TNLCDH/314bb31e5904861f46e7392b48d96ed13088e19c3695ddc7e54b86d71b013d4e",
+    "company": "TOTM TECHNOLOGIES LIMITED",
+    "security": "TOTM TECHNOLOGIES LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Receipt of Listing and Quotation Notice for Acquisition of Orobo",
+    "timestamp": "28 Dec 2026 02:36 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/AUUXW6ZJF1TNLCDH/314bb31e5904861f46e7392b48d96ed13088e19c3695ddc7e54b86d71b013d4e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/7TU1PQX6EINK5TF3/fb31e95c11a6b27729d577be5fc39254c9158226f67023e8fd4f359d4c3c55b8",
     "company": "WILMAR INTERNATIONAL LIMITED",
     "security": "WILMAR INTERNATIONAL LIMITED",
@@ -6326,18 +6339,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/XVI67DCBHU828WQF/9dc17f09ba91407d1c481b5f8e9577b4523714b6ffd7c04b899a1c6df1682522",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/TB8RKE3FDOXSL6MP/919877f48ef1bac36aa7a228b53eded352465e9380e9916628122cfd8c984ee0",
-    "company": "USP GROUP LIMITED",
-    "security": "USP GROUP LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::Submission of Proposal for the Resumption of Trading",
-    "timestamp": "30 Oct 2026 09:02 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/TB8RKE3FDOXSL6MP/919877f48ef1bac36aa7a228b53eded352465e9380e9916628122cfd8c984ee0",
-    "rules": [
-      "Trading Halt / Suspension"
     ]
   }
 ]
