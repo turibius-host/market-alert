@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ALLIFPZI1QW9J41V/48b5f6b29bc4ec462696a08b7acea0aeb084bcc53930318ae6beca69f5b25144",
+    "company": "ASIATIC GROUP (HOLDINGS) LIMITED",
+    "security": "ASIATIC GROUP (HOLDINGS) LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::PROPOSED ACQUISITION OF KARRUS MOBILITY SDN. BHD. - VARIATION OF ACQUISITION AGREEMENT & COMPLETION",
+    "timestamp": "28 Dec 2026 06:43 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ALLIFPZI1QW9J41V/48b5f6b29bc4ec462696a08b7acea0aeb084bcc53930318ae6beca69f5b25144",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/AUUXW6ZJF1TNLCDH/314bb31e5904861f46e7392b48d96ed13088e19c3695ddc7e54b86d71b013d4e",
     "company": "TOTM TECHNOLOGIES LIMITED",
     "security": "TOTM TECHNOLOGIES LIMITED",
@@ -6325,18 +6338,6 @@
     "title": "Financial Statements and Related Announcement::Third Quarter Results",
     "timestamp": "30 Oct 2026 09:18 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/OMPI52T9R6AL2WN3/3933f93e24e5d49da240e68f7b139910fecbda6cf98e6e23bd4fc686bedf01ba",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/XVI67DCBHU828WQF/9dc17f09ba91407d1c481b5f8e9577b4523714b6ffd7c04b899a1c6df1682522",
-    "company": "NO VA LAND INVESTMENT GROUP CORPORATION",
-    "security": "",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "30 Oct 2026 09:16 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/XVI67DCBHU828WQF/9dc17f09ba91407d1c481b5f8e9577b4523714b6ffd7c04b899a1c6df1682522",
     "rules": [
       "Financial Results Release"
     ]
