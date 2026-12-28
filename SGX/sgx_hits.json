@@ -1,5 +1,96 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BUCPAUP8PXHVU9XY/41ef324c8a092e187690d887cf201b680dd9df06afb998fce73adfaccd0b8410",
+    "company": "ACROMETA GROUP LIMITED",
+    "security": "ACROMETA GROUP LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Mutual Termination of Indicative Term Sheet in relation to the Proposed Investment",
+    "timestamp": "28 Dec 2026 11:52 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BUCPAUP8PXHVU9XY/41ef324c8a092e187690d887cf201b680dd9df06afb998fce73adfaccd0b8410",
+    "rules": [
+      "MOU / Strategic Investment / Partnership"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/VCSEECEYM19QI87A/7e316dfa44d2540ab7cd96f8f9c4344da92884bae467a370a38ded26252d7405",
+    "company": "EMBRACING FUTURE HOLDINGS LIMITED",
+    "security": "EMBRACING FUTURE HOLDINGS LTD",
+    "category": "Request for Lifting of Trading Halt",
+    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
+    "timestamp": "28 Dec 2026 11:27 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/VCSEECEYM19QI87A/7e316dfa44d2540ab7cd96f8f9c4344da92884bae467a370a38ded26252d7405",
+    "rules": [
+      "Trading Halt / Suspension"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/EAIJ9N0BE0D1ITSU/dedee58a1e2331979acdf2b1e920b2907ad5bd97e3e7b4e54b3dfe4c576d15c0",
+    "company": "EMBRACING FUTURE HOLDINGS LIMITED",
+    "security": "EMBRACING FUTURE HOLDINGS LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Updates on the Proposed Acquisition Transactions",
+    "timestamp": "28 Dec 2026 11:26 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/EAIJ9N0BE0D1ITSU/dedee58a1e2331979acdf2b1e920b2907ad5bd97e3e7b4e54b3dfe4c576d15c0",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OH9192799N0P7H6N/49df41607ae0609ab56dfb2a6c93d3fdb6558c32f46b28199aeace6713bf90c9",
+    "company": "SAMUDERA SHIPPING LINE LTD",
+    "security": "SAMUDERA SHIPPING LINE LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::ENTRY INTO SHIPBUILDING CONTRACT FOR TWO NEW CONTAINER VESSELS",
+    "timestamp": "28 Dec 2026 07:53 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OH9192799N0P7H6N/49df41607ae0609ab56dfb2a6c93d3fdb6558c32f46b28199aeace6713bf90c9",
+    "rules": [
+      "Watchlist: Samudera Shipping"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/LGYVQKS854HAAN51/50596d79b7c9994fadc4991bcaf8b3517c34ddceea6cd29eda467019a6fa7ebc",
+    "company": "SOON HOCK ENTERPRISE HOLDING LIMITED",
+    "security": "SOON HOCK ENTERPRISE HLDG LTD",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Legal Completion for the Acquisition of the Land Parcel Located at 5 Tuas Avenue 13,Singapore 638977",
+    "timestamp": "28 Dec 2026 07:08 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LGYVQKS854HAAN51/50596d79b7c9994fadc4991bcaf8b3517c34ddceea6cd29eda467019a6fa7ebc",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/28M931O0RVP14776/65cc2817e01487437389ad2541c9a0b3f5e1937e1a82b348941be44c2ade2989",
+    "company": "MEIJI YASUDA LIFE INSURANCE COMPANY",
+    "security": "MULTIPLE",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "28 Dec 2026 07:03 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/28M931O0RVP14776/65cc2817e01487437389ad2541c9a0b3f5e1937e1a82b348941be44c2ade2989",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/KJSJ1SVKSYFRT1VJ/bd5b3d87b10c7ccaf53e3771967c934cf9ccaa5fdcb76a8ac3ee15e18b79644e",
+    "company": "ISOTEAM LTD.",
+    "security": "ISOTEAM LTD.",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Completion of Acquisition of Property",
+    "timestamp": "28 Dec 2026 07:00 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/KJSJ1SVKSYFRT1VJ/bd5b3d87b10c7ccaf53e3771967c934cf9ccaa5fdcb76a8ac3ee15e18b79644e",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/ALLIFPZI1QW9J41V/48b5f6b29bc4ec462696a08b7acea0aeb084bcc53930318ae6beca69f5b25144",
     "company": "ASIATIC GROUP (HOLDINGS) LIMITED",
     "security": "ASIATIC GROUP (HOLDINGS) LTD",
@@ -6256,90 +6347,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/YL9NQ0E6LT28XNE4/58c0e7158e99c7b7f2fe41431743d545bf937f20d4d787987c0e2a25caf7ce08",
     "rules": [
       "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/7FMW6HOAKS9E9B7P/f721e2ee10733a5ef405582da4a13237ee73756a505e77a0277aa46493f99c63",
-    "company": "ELITE UK REIT MANAGEMENT PTE. LTD.",
-    "security": "MULTIPLE",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for 3Q2026 and Press Release",
-    "timestamp": "02 Nov 2026 07:16 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/7FMW6HOAKS9E9B7P/f721e2ee10733a5ef405582da4a13237ee73756a505e77a0277aa46493f99c63",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/HJ6D5B28LQWZA5G8/fe33905eeec1ac996cf2fc9e75f9ece98b23a309572b0fdd0781f2c9a2d9ee64",
-    "company": "KATRINA GROUP LTD.",
-    "security": "",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::EXERCISE OF PUT OPTION IN DAILY BEER SINGAPORE PTE. LTD. BY DAILY BEER CO, LTD.",
-    "timestamp": "02 Nov 2026 06:52 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/HJ6D5B28LQWZA5G8/fe33905eeec1ac996cf2fc9e75f9ece98b23a309572b0fdd0781f2c9a2d9ee64",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/N0RCJ06CT7CGWQV0/e0f73846b5b245367dcc145edb9f8804152fb92bc61e0eb81746ade3788d425a",
-    "company": "GREAT EASTERN HOLDINGS LIMITED",
-    "security": "GREAT EASTERN HLDGS LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "02 Nov 2026 06:00 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/N0RCJ06CT7CGWQV0/e0f73846b5b245367dcc145edb9f8804152fb92bc61e0eb81746ade3788d425a",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9ALSAPOFWXUANO3T/989152b778d30fa5c84ed6d5760dd2be5e20be51d668aef14f53bcc17e9f27fc",
-    "company": "NIO INC.",
-    "security": "NIO INC. OV",
-    "category": "General Announcement",
-    "title": "General Announcement::NIO Inc. Provides October 2026 Delivery Update",
-    "timestamp": "01 Nov 2026 12:16 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9ALSAPOFWXUANO3T/989152b778d30fa5c84ed6d5760dd2be5e20be51d668aef14f53bcc17e9f27fc",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/THDHQKO1EO3JF79N/6ee5ffd380dd41557b185f47d65671af67186d53d26c50647c6009d515ad493a",
-    "company": "MIYOSHI LIMITED",
-    "security": "MIYOSHI LIMITED",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Full Yearly Results",
-    "timestamp": "30 Oct 2026 11:11 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/THDHQKO1EO3JF79N/6ee5ffd380dd41557b185f47d65671af67186d53d26c50647c6009d515ad493a",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/2ZNVLDQ2JINTVA90/cb0e530a051f24726660bf743a8a66075dcb65e6de5d7ddfb7ac656072b03e01",
-    "company": "AJJ MEDTECH HOLDINGS LIMITED",
-    "security": "AJJ MEDTECH HOLDINGS LIMITED",
-    "category": "Placements",
-    "title": "REPL::Placements::COMPLETION OF THE PROPOSED PLACEMENT OF AN AGGREGATE OF 150,227,273 NEW ORDINARY SHARES",
-    "timestamp": "30 Oct 2026 10:30 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2ZNVLDQ2JINTVA90/cb0e530a051f24726660bf743a8a66075dcb65e6de5d7ddfb7ac656072b03e01",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OMPI52T9R6AL2WN3/3933f93e24e5d49da240e68f7b139910fecbda6cf98e6e23bd4fc686bedf01ba",
-    "company": "NO VA LAND INVESTMENT GROUP CORPORATION",
-    "security": "",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Third Quarter Results",
-    "timestamp": "30 Oct 2026 09:18 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OMPI52T9R6AL2WN3/3933f93e24e5d49da240e68f7b139910fecbda6cf98e6e23bd4fc686bedf01ba",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
