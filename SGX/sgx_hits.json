@@ -1,5 +1,58 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/4YFJZXSTEHT6MH9K/db93965c32359e9041d20f6f978a60b1e5504c1d4c38774cbf0ae96bbd567d9f",
+    "company": "ASPIAL LIFESTYLE LIMITED",
+    "security": "ASPIAL LIFESTYLE LIMITED",
+    "category": "Employee Stock Option/ Share Scheme",
+    "title": "Employee Stock Option/ Share Scheme::Transfer of Treasury Shares & Grant of Share Awards Pursuant to Performance Share Plan 2022",
+    "timestamp": "29 Dec 2026 11:41 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/4YFJZXSTEHT6MH9K/db93965c32359e9041d20f6f978a60b1e5504c1d4c38774cbf0ae96bbd567d9f",
+    "rules": [
+      "Watchlist: Aspial Lifestyle"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/A3NPZ1L2QK3G2T4T/add800204b764d6235514897e1dd7f9f1dec85848b9366408f14f35257b7f70e",
+    "company": "PT FREEPORT INDONESIA",
+    "security": "",
+    "category": "General Announcement",
+    "title": "General Announcement::Full Redemption, Cancellation and Delisting of US$750,000,000 4.763% Senior Notes due 2027",
+    "timestamp": "29 Dec 2026 11:19 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/A3NPZ1L2QK3G2T4T/add800204b764d6235514897e1dd7f9f1dec85848b9366408f14f35257b7f70e",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/J074VAN74RYOKEWS/8500901a78932ae27b8f814c1e5dbf485119a77cc1a3836ec18eb79b59c73758",
+    "company": "LHN LIMITED",
+    "security": "LHN LIMITED",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Proposed Sale of 288RV & 298RV and Leaseback - Extension of Completion Date",
+    "timestamp": "29 Dec 2026 09:59 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/J074VAN74RYOKEWS/8500901a78932ae27b8f814c1e5dbf485119a77cc1a3836ec18eb79b59c73758",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/DTBPKISL7UFRXIDT/ca562ef8a50c92af5db2b9da9a03ab589c697b6874fa64b40f9b77a8d4be6c29",
+    "company": "SAMUDERA SHIPPING LINE LTD",
+    "security": "SAMUDERA SHIPPING LINE LTD",
+    "category": "General Announcement",
+    "title": "General Announcement::COMPLETION OF DISPOSAL OF TANKER - MT SINAR BUSAN",
+    "timestamp": "29 Dec 2026 09:39 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/DTBPKISL7UFRXIDT/ca562ef8a50c92af5db2b9da9a03ab589c697b6874fa64b40f9b77a8d4be6c29",
+    "rules": [
+      "Watchlist: Samudera Shipping",
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/8YTFUV2GUZXE6U9Z/f167aa65894a936f7a365aa18c26d2ec823e2bd8f240995f7a99f130437e8e3f",
     "company": "MDR LIMITED",
     "security": "MDR LIMITED",
@@ -6300,54 +6353,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/YKHYUYWCGDZ328A2/8bff398a89bced45a33060caae08213b4db397aa8260a9e0dc83d1fe05952ec6",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/IDSA6FIKXBEOPOYA/dcdaf15bec845cfdbeecb1038b63d17362f1d07b7838a73f2e25d45e687f5226",
-    "company": "SBI HOLDINGS, INC",
-    "security": "SBI HOLDINGS JPY100B Z310725",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "02 Nov 2026 09:59 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/IDSA6FIKXBEOPOYA/dcdaf15bec845cfdbeecb1038b63d17362f1d07b7838a73f2e25d45e687f5226",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/Y0YIHQJTEACP6I1L/61a4aecc0e9ae24645e6356a39aa840079e5d61dbad1813ba6e370877d7d9df3",
-    "company": "ALPHA INTEGRATED REIT MANAGEMENT PTE. LTD.",
-    "security": "ALPHA INTEGRATED REIT",
-    "category": "Announcement of Cessation",
-    "title": "Change - Announcement of Cessation::Cessation of CEO",
-    "timestamp": "02 Nov 2026 07:58 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/Y0YIHQJTEACP6I1L/61a4aecc0e9ae24645e6356a39aa840079e5d61dbad1813ba6e370877d7d9df3",
-    "rules": [
-      "Key Executive Resignation"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/50A6C2RB5TVHI3JJ/a8394bb8a5099a028a9931b2b544b389d2f874b4b232220d7fc22cbbf6ddca6c",
-    "company": "METROCON HOLDINGS LIMITED",
-    "security": "METROCON HOLDINGS LIMITED",
-    "category": "General Announcement",
-    "title": "General Announcement::Request for Lifting of Trading Halt - Sponsor's Statement",
-    "timestamp": "02 Nov 2026 07:28 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/50A6C2RB5TVHI3JJ/a8394bb8a5099a028a9931b2b544b389d2f874b4b232220d7fc22cbbf6ddca6c",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/UBHDZL7JFF5YJVHN/d1ad79e1dafc6b23bcc51fc1ef00f37abfedfa61178b96561b38b1302bf4f354",
-    "company": "METROCON HOLDINGS LIMITED",
-    "security": "METROCON HOLDINGS LIMITED",
-    "category": "Request for Lifting of Trading Halt",
-    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
-    "timestamp": "02 Nov 2026 07:28 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/UBHDZL7JFF5YJVHN/d1ad79e1dafc6b23bcc51fc1ef00f37abfedfa61178b96561b38b1302bf4f354",
-    "rules": [
-      "Trading Halt / Suspension"
     ]
   }
 ]
