@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6YP8S63V96ESC0EK/cbacf5cec3d4e51d5f129cc84e560fae6738aac71076ccc6fb820007633d699b",
+    "company": "HEATEC JIETONG HOLDINGS LTD.",
+    "security": "HEATEC JIETONG HOLDINGS LTD.",
+    "category": "Announcement of Cessation",
+    "title": "Change - Announcement of Cessation::Cessation of Chief Executive Officer",
+    "timestamp": "30 Dec 2026 07:11 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6YP8S63V96ESC0EK/cbacf5cec3d4e51d5f129cc84e560fae6738aac71076ccc6fb820007633d699b",
+    "rules": [
+      "Key Executive Resignation"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/APQS9MBYYEDXQYEZ/6b71dfaa9ce964c89c3f84253336e543f46012ee665cbeb4823ed23b49c11bf5",
+    "company": "EINDEC CORPORATION LIMITED",
+    "security": "EINDEC CORPORATION LIMITED",
+    "category": "General Announcement",
+    "title": "General Announcement::Notification on Disposal of Shares by Controlling Shareholder",
+    "timestamp": "30 Dec 2026 06:59 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/APQS9MBYYEDXQYEZ/6b71dfaa9ce964c89c3f84253336e543f46012ee665cbeb4823ed23b49c11bf5",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/UG62KNMQMKH4AITY/81515eaa719e7feabfdc0ec2cbcd839ac95ec19aa50823d684c22c8de6159e6f",
     "company": "DIGITAL CORE REIT MANAGEMENT PTE. LTD.",
     "security": "DIGITAL CORE REIT",
@@ -6331,30 +6357,6 @@
     "title": "Asset Acquisitions and Disposals::EXPROPRIATION OF CERTAIN LAND AND ATTACHMENTS THERETO IN YANTIAN",
     "timestamp": "02 Nov 2026 06:25 PM",
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/7JADJOJI5835BULQ/98781a2b8f5d74e4f30be95ebc8363dda9fa7535fce81201cc51f83e08425c2b",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/B9L0GEFTXR0717LO/22e29cad3825212fd5740df0b247d4440a7660537ec791d1cc3535091ec2c6f7",
-    "company": "HPHT FINANCE (25) LIMITED",
-    "security": "HPHTFIN US$500M5%N300221",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::EXPROPRIATION OF CERTAIN LAND AND ATTACHMENTS THERETO IN YANTIAN",
-    "timestamp": "02 Nov 2026 06:23 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/B9L0GEFTXR0717LO/22e29cad3825212fd5740df0b247d4440a7660537ec791d1cc3535091ec2c6f7",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/OFQI9IRE7QE3BBUJ/d9bbc0ee24d06a11b9dabdefae14dcf6a69344eb598b60db3054d42afdd79ff2",
-    "company": "HUTCHISON PORT HOLDINGS MANAGEMENT PTE. LIMITED",
-    "security": "HUTCHISON PORT HOLDINGS TRUST",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::EXPROPRIATION OF CERTAIN LAND AND ATTACHMENTS THERETO IN YANTIAN",
-    "timestamp": "02 Nov 2026 06:19 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/OFQI9IRE7QE3BBUJ/d9bbc0ee24d06a11b9dabdefae14dcf6a69344eb598b60db3054d42afdd79ff2",
     "rules": [
       "Major Asset Acquisition / Disposal"
     ]
