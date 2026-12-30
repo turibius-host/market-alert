@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/N3XI2E9V95EAZXBJ/8afef2a40c3dad18e624b43d0cd435baf2c9b80bfaf55e009037ede1c2a9d5d7",
+    "company": "ASPIAL LIFESTYLE LIMITED",
+    "security": "ASPIAL LIFESTYLE LIMITED",
+    "category": "Interested Person Transaction",
+    "title": "Interested Person Transaction::Interested Person Transactions",
+    "timestamp": "30 Dec 2026 11:42 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/N3XI2E9V95EAZXBJ/8afef2a40c3dad18e624b43d0cd435baf2c9b80bfaf55e009037ede1c2a9d5d7",
+    "rules": [
+      "Watchlist: Aspial Lifestyle"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/NVG39E8PIM6I42J3/aa7925ac42dbce2d1fd2eba64b05303cb0a4e3c509d201520089a56baa9a29ec",
+    "company": "THE TRENDLINES GROUP LTD.",
+    "security": "THE TRENDLINES GROUP LTD.",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Secondary Sale of Shares in Escala Medical Ltd.",
+    "timestamp": "30 Dec 2026 11:36 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/NVG39E8PIM6I42J3/aa7925ac42dbce2d1fd2eba64b05303cb0a4e3c509d201520089a56baa9a29ec",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/MRIRSSUF94EM0QN6/6263eae23d9c06fa7de58614ebfab1a2ccc2ba699a753455f8306ecc93bad316",
+    "company": "WORLD PRECISION MACHINERY LIMITED",
+    "security": "WORLD PRECISION MACHINERY LTD",
+    "category": "Interested Person Transaction",
+    "title": "Interested Person Transaction::Proposed Acquisition of Qashqadaryo World Cotton",
+    "timestamp": "30 Dec 2026 11:14 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/MRIRSSUF94EM0QN6/6263eae23d9c06fa7de58614ebfab1a2ccc2ba699a753455f8306ecc93bad316",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/9Z07O252FGG52P6U/fb9538febb0a9f449b71532fb5fe7390752ab8fcd347336b446fbab8d9944dec",
+    "company": "ISEC HEALTHCARE LTD.",
+    "security": "ISEC HEALTHCARE LTD.",
+    "category": "General Announcement",
+    "title": "General Announcement::BUSINESS UPDATE - ISEC SDN. BHD.",
+    "timestamp": "30 Dec 2026 10:38 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/9Z07O252FGG52P6U/fb9538febb0a9f449b71532fb5fe7390752ab8fcd347336b446fbab8d9944dec",
+    "rules": [
+      "Trading / Business / Delivery Update"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/6YP8S63V96ESC0EK/cbacf5cec3d4e51d5f129cc84e560fae6738aac71076ccc6fb820007633d699b",
     "company": "HEATEC JIETONG HOLDINGS LTD.",
     "security": "HEATEC JIETONG HOLDINGS LTD.",
@@ -6311,54 +6363,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/U4KM3IZH97SEHPYW/0fd17b3ad61f0532efaf3942f92a6fa45c747263a77d2d78ae21b33aea143424",
     "rules": [
       "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8Y4P5HREBX63AL20/d7ac8c27335e1d29fb137a623178c525d3e9b820a194b6ef9451c760dd9d90f9",
-    "company": "PARKWAY TRUST MANAGEMENT LIMITED",
-    "security": "PARKWAYLIFE REIT",
-    "category": "General Announcement",
-    "title": "General Announcement::Business Update for 3Q 2026",
-    "timestamp": "03 Nov 2026 07:28 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8Y4P5HREBX63AL20/d7ac8c27335e1d29fb137a623178c525d3e9b820a194b6ef9451c760dd9d90f9",
-    "rules": [
-      "Trading / Business / Delivery Update"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8GNVT3Y19N3NWXZB/7791c5d01fed77fd1fe4fba7e4578c2251147f2df8428e82b0a3fbbcb7c26036",
-    "company": "DIGITAL CORE REIT MANAGEMENT PTE. LTD.",
-    "security": "DIGITAL CORE REIT",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Completion of Proposed Divestment of Three North American Assets",
-    "timestamp": "03 Nov 2026 07:27 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8GNVT3Y19N3NWXZB/7791c5d01fed77fd1fe4fba7e4578c2251147f2df8428e82b0a3fbbcb7c26036",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/43IK0HCCEBK6V3L0/2b70d5fed3d1b8473aceb5280900ae0316b609ab3145ab7303126865b574bafe",
-    "company": "METAPLANET INC.",
-    "security": "METAPLANET JPY52B Z311029",
-    "category": "General Announcement",
-    "title": "General Announcement::Notice Regarding the Status of Acquisition of Treasury Shares",
-    "timestamp": "02 Nov 2026 10:35 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/43IK0HCCEBK6V3L0/2b70d5fed3d1b8473aceb5280900ae0316b609ab3145ab7303126865b574bafe",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/7JADJOJI5835BULQ/98781a2b8f5d74e4f30be95ebc8363dda9fa7535fce81201cc51f83e08425c2b",
-    "company": "HPHT FINANCE (26) LIMITED",
-    "security": "HPHTFIN US$500M5.125%N310827",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::EXPROPRIATION OF CERTAIN LAND AND ATTACHMENTS THERETO IN YANTIAN",
-    "timestamp": "02 Nov 2026 06:25 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/7JADJOJI5835BULQ/98781a2b8f5d74e4f30be95ebc8363dda9fa7535fce81201cc51f83e08425c2b",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
