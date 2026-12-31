@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/MZ0SERJKXDIVYCCT/73b2a1b00d62f4bfbd45191b9d6fe74c9cdb142918f416a8620ba265c47612ca",
+    "company": "KEONG HONG HOLDINGS LIMITED",
+    "security": "KEONG HONG HOLDINGS LIMITED",
+    "category": "Waiver",
+    "title": "Waiver::EXTENSION OF TIME TO HOLD AGM, ISSUE AR, SR & RELEASE 1Q2027 RESULTS",
+    "timestamp": "31 Dec 2026 09:41 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/MZ0SERJKXDIVYCCT/73b2a1b00d62f4bfbd45191b9d6fe74c9cdb142918f416a8620ba265c47612ca",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/3EQ2U0B8RJ7DJYDI/08a80cfaadd4e42a1995180395d61e0cda0a37b1f2957ba35fa8bce941f168e5",
+    "company": "ASPIAL LIFESTYLE LIMITED",
+    "security": "MULTIPLE",
+    "category": "General Announcement",
+    "title": "General Announcement::Replacement Announcement - Cancellation of Proposed Repurchase of Series 004 & Series 005 Notes",
+    "timestamp": "31 Dec 2026 07:51 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/3EQ2U0B8RJ7DJYDI/08a80cfaadd4e42a1995180395d61e0cda0a37b1f2957ba35fa8bce941f168e5",
+    "rules": [
+      "Watchlist: Aspial Lifestyle"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/548NLYGVSCHN75J0/68ee9c907742601eaab0f0620a4f037a4bfd3f1240af6a9f51f05c4450c83efd",
+    "company": "ASPIAL LIFESTYLE LIMITED",
+    "security": "ASPIAL LIFESTYLE LIMITED",
+    "category": "Share Buy Back-On Market",
+    "title": "Share Buy Back - Daily Share Buy-Back Notice::Daily Share Buy Back",
+    "timestamp": "31 Dec 2026 07:49 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/548NLYGVSCHN75J0/68ee9c907742601eaab0f0620a4f037a4bfd3f1240af6a9f51f05c4450c83efd",
+    "rules": [
+      "Watchlist: Aspial Lifestyle"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/6ONLAKXGU45Y2QEZ/d15a3a49b7c10e5c90e6c4ed5f984893dbff39ff7d7f3219d3f42df88d871fb7",
     "company": "KEPPEL INFRASTRUCTURE FUND MANAGEMENT PTE LTD",
     "security": "KEPPEL INFRA TRUST WEF 2015",
@@ -6333,42 +6372,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/YUHC1AVN0NGNL7QR/a86e0d970de1011ac11c5094af2d261228af899b05cdc88549ef797066ab7bf7",
     "rules": [
       "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/O5UGCB023SY2J3PZ/3b47ae397b5b20a6143035fee890c45dd73f503d9bb6a713506fa66b22632e82",
-    "company": "KOP LIMITED",
-    "security": "KOP LIMITED",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "03 Nov 2026 06:50 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/O5UGCB023SY2J3PZ/3b47ae397b5b20a6143035fee890c45dd73f503d9bb6a713506fa66b22632e82",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/870U3Z3BYINCLSKS/3c028fa66c1feee13e1fecdd3912ae7d587a500412b082e405924dd9a06c4cbb",
-    "company": "STATE BANK OF INDIA",
-    "security": "MULTIPLE",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Second Quarter and/ or Half Yearly Results",
-    "timestamp": "03 Nov 2026 06:29 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/870U3Z3BYINCLSKS/3c028fa66c1feee13e1fecdd3912ae7d587a500412b082e405924dd9a06c4cbb",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/ZLXF63TLGZURF9BW/041a97bcf4bdc76d9d89c9ff94386f31f97b1e029e635794584d607a1840323c",
-    "company": "KOH BROTHERS GROUP LIMITED",
-    "security": "",
-    "category": "General Announcement",
-    "title": "General Announcement::Koh Brothers Eco Engineering Limited - Propose Renounceable Underwritten Rights Issue",
-    "timestamp": "03 Nov 2026 06:20 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZLXF63TLGZURF9BW/041a97bcf4bdc76d9d89c9ff94386f31f97b1e029e635794584d607a1840323c",
-    "rules": [
-      "Rights Issue / Placement / Fundraising"
     ]
   }
 ]
