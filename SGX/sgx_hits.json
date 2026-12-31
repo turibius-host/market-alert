@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/6ONLAKXGU45Y2QEZ/d15a3a49b7c10e5c90e6c4ed5f984893dbff39ff7d7f3219d3f42df88d871fb7",
+    "company": "KEPPEL INFRASTRUCTURE FUND MANAGEMENT PTE LTD",
+    "security": "KEPPEL INFRA TRUST WEF 2015",
+    "category": "Asset Acquisitions and Disposals",
+    "title": "Asset Acquisitions and Disposals::Completion of the Acquisition of a 70% Interest in Keppel Sakra Cogen Pte. Ltd.",
+    "timestamp": "31 Dec 2026 05:16 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/6ONLAKXGU45Y2QEZ/d15a3a49b7c10e5c90e6c4ed5f984893dbff39ff7d7f3219d3f42df88d871fb7",
+    "rules": [
+      "Major Asset Acquisition / Disposal"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/BB6OHHY8O1TPWWBF/759fff30a1d463053e2e9d85dea6201ef40d624910e2fe120877e36618337628",
     "company": "BROMAT HOLDINGS LTD",
     "security": "BROMAT HOLDINGS LTD",
@@ -6356,18 +6369,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/ZLXF63TLGZURF9BW/041a97bcf4bdc76d9d89c9ff94386f31f97b1e029e635794584d607a1840323c",
     "rules": [
       "Rights Issue / Placement / Fundraising"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/5RGHMHG7C09SZ4UF/397c0700ac6e38c868615a84c050157fed5cb85e4296b22a3ee8aa13b29f250d",
-    "company": "SIA ENGINEERING COMPANY LIMITED",
-    "security": "SIA ENGINEERING CO LTD",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Announcement pursuant to Rule 706A of SGXListing Manual",
-    "timestamp": "03 Nov 2026 05:52 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/5RGHMHG7C09SZ4UF/397c0700ac6e38c868615a84c050157fed5cb85e4296b22a3ee8aa13b29f250d",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
