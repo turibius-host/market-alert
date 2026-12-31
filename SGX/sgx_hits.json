@@ -1,5 +1,58 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BB6OHHY8O1TPWWBF/759fff30a1d463053e2e9d85dea6201ef40d624910e2fe120877e36618337628",
+    "company": "BROMAT HOLDINGS LTD",
+    "security": "BROMAT HOLDINGS LTD",
+    "category": "Placements",
+    "title": "Placements::Placement of 32,896,471 Shares in the Company's Share Capital - Lapse of Term Sheet",
+    "timestamp": "31 Dec 2026 07:59 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BB6OHHY8O1TPWWBF/759fff30a1d463053e2e9d85dea6201ef40d624910e2fe120877e36618337628",
+    "rules": [
+      "Rights Issue / Placement / Fundraising",
+      "MOU / Strategic Investment / Partnership"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/AQV1EFM22QBU5S8D/aa913b8aa71ddd9020bd50f049ff1bcd99281f32fce65ed792fff559ed5ff96c",
+    "company": "FRASER AND NEAVE LIMITED.",
+    "security": "FRASER AND NEAVE, LIMITED",
+    "category": "Announcement of Cessation",
+    "title": "Change - Announcement of Cessation::Cessation of Chief Executive Officer - Times Publishing Limited",
+    "timestamp": "31 Dec 2026 07:30 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/AQV1EFM22QBU5S8D/aa913b8aa71ddd9020bd50f049ff1bcd99281f32fce65ed792fff559ed5ff96c",
+    "rules": [
+      "Key Executive Resignation"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/GUWMQVDQ0RMFP6UM/4e407c76ffe1f712fe02bb9907a112d296a6ed8db26603e68d825e4853d67288",
+    "company": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "security": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "category": "General Announcement",
+    "title": "General Announcement::Proposed Privatisation of SIIC Env by way of a Scheme of Arrangement - Investor Presentation",
+    "timestamp": "31 Dec 2026 06:02 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/GUWMQVDQ0RMFP6UM/4e407c76ffe1f712fe02bb9907a112d296a6ed8db26603e68d825e4853d67288",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/EUHW0Z1UXKTLZC1V/5818036c5791d1ca2e6182db11018358201fb44ffd430f1fcdd7cc2a676e831e",
+    "company": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "security": "SIIC ENVIRONMENT HOLDINGS LTD.",
+    "category": "Other Scheme of Arrangement",
+    "title": "Other Scheme of Arrangement::Proposed Privatisation of SIIC Env by the Offeror by way of a Scheme of Arrangement",
+    "timestamp": "31 Dec 2026 06:02 AM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/EUHW0Z1UXKTLZC1V/5818036c5791d1ca2e6182db11018358201fb44ffd430f1fcdd7cc2a676e831e",
+    "rules": [
+      "Takeover / Privatisation Offer"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/N3XI2E9V95EAZXBJ/8afef2a40c3dad18e624b43d0cd435baf2c9b80bfaf55e009037ede1c2a9d5d7",
     "company": "ASPIAL LIFESTYLE LIMITED",
     "security": "ASPIAL LIFESTYLE LIMITED",
@@ -6315,54 +6368,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/5RGHMHG7C09SZ4UF/397c0700ac6e38c868615a84c050157fed5cb85e4296b22a3ee8aa13b29f250d",
     "rules": [
       "Major Asset Acquisition / Disposal"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/L02QH6LA3D5L24OE/4483dfa0b05b212a144038c14a5b7ce9d5eb2c19e90bc70d3861cca4448a301b",
-    "company": "SIA ENGINEERING COMPANY LIMITED",
-    "security": "SIA ENGINEERING CO LTD",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::Half Yearly Results",
-    "timestamp": "03 Nov 2026 05:49 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/L02QH6LA3D5L24OE/4483dfa0b05b212a144038c14a5b7ce9d5eb2c19e90bc70d3861cca4448a301b",
-    "rules": [
-      "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/BOU3NHHX93MIOML0/49df56b92ba4641f12ffd6e7999b9df0f786c8fdbae924b7a74b280682e7ff7c",
-    "company": "LONZA GROUP LTD",
-    "security": "LONZA GROUP LTD",
-    "category": "Request for Lifting of Trading Halt",
-    "title": "Request for Lifting of Trading Halt::Request for Lifting of Trading Halt",
-    "timestamp": "03 Nov 2026 02:31 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/BOU3NHHX93MIOML0/49df56b92ba4641f12ffd6e7999b9df0f786c8fdbae924b7a74b280682e7ff7c",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/8K8QK76VSRGNULEV/2234df0640c23568d743e68b8c8f30d7abb5d34aec10ca4cb8464304cfb0e342",
-    "company": "LONZA GROUP LTD",
-    "security": "LONZA GROUP LTD",
-    "category": "Request for Trading Halt",
-    "title": "Request for Trading Halt::Request for Trading Halt",
-    "timestamp": "03 Nov 2026 02:01 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/8K8QK76VSRGNULEV/2234df0640c23568d743e68b8c8f30d7abb5d34aec10ca4cb8464304cfb0e342",
-    "rules": [
-      "Trading Halt / Suspension"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/U4KM3IZH97SEHPYW/0fd17b3ad61f0532efaf3942f92a6fa45c747263a77d2d78ae21b33aea143424",
-    "company": "CAPITAL WORLD LIMITED.",
-    "security": "CAPITAL WORLD LIMITED.",
-    "category": "Request for Trading Halt",
-    "title": "Request for Trading Halt::Request for Trading Halt",
-    "timestamp": "03 Nov 2026 07:31 AM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/U4KM3IZH97SEHPYW/0fd17b3ad61f0532efaf3942f92a6fa45c747263a77d2d78ae21b33aea143424",
-    "rules": [
-      "Trading Halt / Suspension"
     ]
   }
 ]
