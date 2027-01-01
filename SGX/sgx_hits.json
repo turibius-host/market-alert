@@ -1,5 +1,19 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/2DT8N1G08022TFMP/5b4702ff7822fb58c6b7a0ec9e4ddee35ad5fe33e745ab2f7b2409e706061b3f",
+    "company": "NIO INC.",
+    "security": "NIO INC. OV",
+    "category": "General Announcement",
+    "title": "General Announcement::NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
+    "timestamp": "01 Jan 2027 12:45 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/2DT8N1G08022TFMP/5b4702ff7822fb58c6b7a0ec9e4ddee35ad5fe33e745ab2f7b2409e706061b3f",
+    "rules": [
+      "Financial Results Release",
+      "Trading / Business / Delivery Update"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/MZ0SERJKXDIVYCCT/73b2a1b00d62f4bfbd45191b9d6fe74c9cdb142918f416a8620ba265c47612ca",
     "company": "KEONG HONG HOLDINGS LIMITED",
     "security": "KEONG HONG HOLDINGS LIMITED",
@@ -6360,18 +6374,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/7CQNW1S8T7SPI9HC/2b5628051833d67d2ac284e30700caec17ef5faa102e4d3141227b33e4ea0d0e",
     "rules": [
       "Financial Results Release"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/YUHC1AVN0NGNL7QR/a86e0d970de1011ac11c5094af2d261228af899b05cdc88549ef797066ab7bf7",
-    "company": "SAMUDERA SHIPPING LINE LTD",
-    "security": "SAMUDERA SHIPPING LINE LTD",
-    "category": "Asset Acquisitions and Disposals",
-    "title": "Asset Acquisitions and Disposals::Entry Into Shipbuilding Contracts For Two New Container Vessels",
-    "timestamp": "03 Nov 2026 06:51 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/YUHC1AVN0NGNL7QR/a86e0d970de1011ac11c5094af2d261228af899b05cdc88549ef797066ab7bf7",
-    "rules": [
-      "Major Asset Acquisition / Disposal"
     ]
   }
 ]
