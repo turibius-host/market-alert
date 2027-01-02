@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://links.sgx.com/1.0.0/corporate-announcements/LLO3MSFOXV52NN5Y/3b078e8bdd0409679bba95907b74959d838f541826aa0302c46fed1c5390c400",
+    "company": "VIBRANT GROUP LIMITED",
+    "security": "VIBRANT GROUP LIMITED",
+    "category": "Financial Statements",
+    "title": "Financial Statements and Related Announcement::Half Yearly Results",
+    "timestamp": "02 Jan 2027 10:28 PM",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/LLO3MSFOXV52NN5Y/3b078e8bdd0409679bba95907b74959d838f541826aa0302c46fed1c5390c400",
+    "rules": [
+      "Financial Results Release"
+    ],
+    "emailed": true
+  },
+  {
     "id": "https://links.sgx.com/1.0.0/corporate-announcements/2DT8N1G08022TFMP/5b4702ff7822fb58c6b7a0ec9e4ddee35ad5fe33e745ab2f7b2409e706061b3f",
     "company": "NIO INC.",
     "security": "NIO INC. OV",
@@ -6362,18 +6375,6 @@
     "url": "https://links.sgx.com/1.0.0/corporate-announcements/6PRASH6U2UWV30JE/e1a52339807e4c7608b108f53c429807a4892aef1ae3333c7cd55ac4d662addc",
     "rules": [
       "Bonus Issue / Capitalisation Issue"
-    ]
-  },
-  {
-    "id": "https://links.sgx.com/1.0.0/corporate-announcements/7CQNW1S8T7SPI9HC/2b5628051833d67d2ac284e30700caec17ef5faa102e4d3141227b33e4ea0d0e",
-    "company": "NOONTALK MEDIA LIMITED",
-    "security": "NOONTALK MEDIA LIMITED",
-    "category": "Financial Statements",
-    "title": "Financial Statements and Related Announcement::First Quarter Results",
-    "timestamp": "03 Nov 2026 07:03 PM",
-    "url": "https://links.sgx.com/1.0.0/corporate-announcements/7CQNW1S8T7SPI9HC/2b5628051833d67d2ac284e30700caec17ef5faa102e4d3141227b33e4ea0d0e",
-    "rules": [
-      "Financial Results Release"
     ]
   }
 ]
